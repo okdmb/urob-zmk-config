@@ -1,6 +1,6 @@
 /* LAYERS */
 
-#define DEF 0
+#define BASE 0
 #define GAM 1
 #define NUM 2
 #define NAV 3
