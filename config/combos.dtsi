@@ -126,7 +126,7 @@ ZMK_COMBO(backspace ,  &kp BACKSPACE, LT4 LT5, ALL)
 //ZMK_COMBO(escape ,  &kp ESC, LT4 LT5, ALL)
 //ZMK_COMBO(tab ,  &kp TAB, LM1 LM2, ALL)
 //ZMK_COMBO(NAV_Layer ,  &to 4, LT0 LT1, ALL)
-//ZMK_COMBO(Mouse_Layer ,  &to 5, LM2 LM4, ALL)
+ZMK_COMBO(c_MOUSE ,  &to MOUSE, RM3 RM4, ALL)
 
 
 

@@ -120,6 +120,58 @@
     };
 
     /*************************
+     * MOUSE: Mouse control
+     *************************/
+
+    mouse_layer {
+      display-name = "MOUSE";
+
+      bindings = <
+    XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX
+                XXX XXX XXX              XXX XXX XXX>;
+
+      sensor-bindings = <&rgb_encoder>;
+    };
+
+    /*************************
+     * SWAP: Swap between applications
+     *************************/
+
+    swap_layer {
+      display-name = "SWAP";
+
+      bindings = <
+    XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX
+                XXX XXX XXX              XXX XXX XXX>;
+
+      sensor-bindings = <&rgb_encoder>;
+    };
+
+/*template for layer
+    /*************************
+     * MOUSE: Mouse control
+     *************************/
+/*
+    mouse_layer {
+      display-name = "MOUSE";
+
+      bindings = <
+    XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX
+                XXX XXX XXX              XXX XXX XXX>;
+
+      sensor-bindings = <&rgb_encoder>;
+    };
+  */
+
+
+
+    /*************************
      * SYS: System - bluetooth, power, etc
      *************************/
 
