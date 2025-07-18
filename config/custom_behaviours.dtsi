@@ -119,6 +119,13 @@ ZMK_BEHAVIOR(mo_sk, hold_tap,
 //
 
 // DEF layer
+
+// one tap: copy
+// two taps: cut
+ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(INS)>, <&kp LC(X)>;
+  tapping-term-ms = <200>;
+)
+
 ZMK_BEHAVIOR(fn_esc__cmd, tap_dance,
   tapping-term-ms = <180>;
   bindings = <&lt FN ESC>, <&kp LCMD>;
@@ -147,8 +154,3 @@ ZMK_BEHAVIOR(td_rth3, tap_dance,
   tapping-term-ms = <180>;
   bindings = <&num_word NUM>, <&to DEF>;
 )
-
-
-// Tap: copy | double-tap: cut.
-ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(INS)>, <&kp LC(X)>;
-              tapping-term-ms = <200>;)
