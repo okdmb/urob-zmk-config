@@ -37,7 +37,7 @@
      *************************/
 
     default_layer {
-      display-name = "Base";
+      display-name = "BASE";
 
       bindings = <
       GRV_HYP &as LS(F10) Q    &kp W     &as END E          &as LC(LS(Z)) R &kp T       _UP       &kp Y   &kp U  &kp I    &kp O     &kp P      BSL_HYP

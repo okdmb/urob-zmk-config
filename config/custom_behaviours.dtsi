@@ -181,6 +181,7 @@ ZMK_BEHAVIOR(f5__num_sl, tap_dance,
   bindings = <&kp F5>, <&sl NUM>;
 )
 
+// defined as NUM_WORD in defines.h
 // one tap: num-word
 // two taps: exit to DEF
 ZMK_BEHAVIOR(td_rth3, tap_dance,
