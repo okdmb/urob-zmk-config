@@ -5,6 +5,7 @@
 #define NUM 2
 #define NAV 3
 #define FN  4
-#define SYS 5
+#define MOUSE 5
 #define SWAP 6
-#define MOUSE 7
+#define SYS 7
+
