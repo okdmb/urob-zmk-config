@@ -25,12 +25,12 @@
 /* configure behaviour defaults */
 
 &sk {
-  release-after-ms = <900>;
-  quick-release;
+  release-after-ms = <900>; // release after 0.6s
+  quick-release;            // no double capitalization when rolling keys
 };
 
-&sl { // Allow sticky mods to chord across sticky layers.
-  ignore-modifiers;
+&sl {
+  ignore-modifiers; // allow sticky mods to chord across sticky layers
 };
 
 &lt {
