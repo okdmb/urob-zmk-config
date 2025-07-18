@@ -6,4 +6,4 @@
 #define NAV 3
 #define FN  4
 #define SYS 5
-
+#define SWAP 6
