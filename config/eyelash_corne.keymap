@@ -127,10 +127,10 @@
       display-name = "MOUSE";
 
       bindings = <
-    XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
-    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
-    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX
-                XXX XXX XXX              XXX XXX XXX>;
+    XXX &kp LS(F10)     &mmv MOVE_UP    &kp RET          &mkp LCLK            &msc SCRL_UP        ___      XXX XXX XXX XXX XXX XXX
+    XXX &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &hmr_clk LCTRL RCLK  &msc SCRL_DOWN  ___ ___ ___  XXX XXX XXX XXX &to 0 XXX
+    XXX &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT  XXX    &as N5 B        &to 0           ___      &as LC(END) LC(HOME)  &kp PG_DN            &kp PG_UP XXX XXX XXX
+                &mkp MCLK        &mkp LCLK            &mkp RCLK              &mkp LCLK             &mkp RCLK XXX>;
 
       sensor-bindings = <&rgb_encoder>;
     };
