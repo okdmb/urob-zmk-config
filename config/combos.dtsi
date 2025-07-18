@@ -117,6 +117,19 @@ ZMK_COMBO(combo_rh_flow,       &m_flow,     RM1 RH1, ALL, COMBO_TERM_SLOW, COMBO
 
 
 
+ZMK_COMBO(c_copy_cut, &m_copy_cut,   LB2 LB3, ALL)  // copy on tap, cut on double-tap, active on all layers
+ZMK_COMBO(paste,    &kp LC(V), LB1 LB2, ALL)
+ZMK_COMBO(undo ,    &kp LC(Z), LB3 LB4, ALL)
+ZMK_COMBO(redo ,    &kp LC(LS(Z)), LB1 LB4, ALL)
+ZMK_COMBO(backspace ,  &kp BACKSPACE, LT4 LT5, ALL)
+
+//ZMK_COMBO(escape ,  &kp ESC, LT4 LT5, ALL)
+//ZMK_COMBO(tab ,  &kp TAB, LM1 LM2, ALL)
+//ZMK_COMBO(NAV_Layer ,  &to 4, LT0 LT1, ALL)
+//ZMK_COMBO(Mouse_Layer ,  &to 5, LM2 LM4, ALL)
+
+
+
 /*
 // Tap: space | Shift + tap: dot -> space -> sticky shift | Hold: nav layer.
 ZMK_HOLD_TAP(lt_spc, bindings = <&mo>, <&spc_morph>; flavor = "balanced";
