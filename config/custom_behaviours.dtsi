@@ -112,6 +112,39 @@ ZMK_BEHAVIOR(mo_sk, hold_tap,
 &num_word {
   continue-list = <BSPC DEL DOT COMMA>;
 };
+
+from ergo-keyboard-confi- possibly needs to be in the eyelash_corne.keymap
+                    https://github.com/okdmb/ergo-keyboard-config/blob/5.0-Stable-25-06-28-12.46PM/config/eyelash_corne.keymap#L220
+
+#define SMART_NUM &smart_num NUM 0
+ZMK_HOLD_TAP(smart_num, bindings = <&mo>, <&num_dance>; flavor = "balanced";
+             tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
+ZMK_TAP_DANCE(num_dance, bindings = <&num_word NUM>, <&sl NUM>;
+              tapping-term-ms = <200>;)
+
+    behaviors {
+
+        num_word: num_word {
+            compatible = "zmk,behavior-auto-layer";
+            #binding-cells = <1>;
+            continue-list = <BSPC DEL KP_DOT DOT COMMA KP_PLUS PLUS KP_MINUS MINUS KP_MULTIPLY STAR KP_DIVIDE FSLH EQUAL>;
+            ignore-numbers;
+        };
+
+        smart_num: smart_num {
+            compatible = "zmk,behavior-hold-tap";
+            label = "SMART_NUM";
+            bindings = <&mo>, <&num_word>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <175>;
+            flavor = "balanced";
+            hold-trigger-key-positions = <41>;
+            quick-tap-ms = <150>;
+            hold-while-undecided;
+        };
+
+
 */
 
 //
