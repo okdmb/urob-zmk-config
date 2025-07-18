@@ -122,7 +122,7 @@ ZMK_BEHAVIOR(mo_sk, hold_tap,
 
 // one tap: copy
 // two taps: cut
-ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(INS)>, <&kp LC(X)>;
+ZMK_TAP_DANCE(m_copy_cut, bindings = <&kp LC(INS)>, <&kp LC(X)>;
   tapping-term-ms = <200>;
 )
 

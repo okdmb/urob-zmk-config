@@ -14,7 +14,7 @@
 #define COMBO_IDLE_SLOW 50
 
 
-ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;)
+
 
 
 // Combos overlapping HRMs are set up as hold-taps themselves to allow for instantaneous
@@ -36,6 +36,13 @@ ZMK_MACRO(vol_up, bindings = <&kp C_VOL_UP>;)
 ZMK_MACRO(trk_next, bindings = <&kp C_NEXT>;)
 ZMK_MACRO(trk_prev, bindings = <&kp C_PREV>;)
 ZMK_MACRO(play_pause, bindings = <&kp C_PP>;)
+
+
+// My Macros
+
+ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;) // to 0, FLow launcher trigger
+
+
 
 // LEFT HAND
 // home row
@@ -102,10 +109,9 @@ ZMK_COMBO(combo_rh_ent,       &kp ENTER,   RT2 RM2, ALL, COMBO_TERM_FAST, COMBO_
 // ZMK_COMBO(combo_ent,       &kp ENTER,   RB2 RB3, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
 
-  /* TO DO - create macro */
 
-// FLow launcher macro
 
+// to 0, FLow launcher trigger
 ZMK_COMBO(combo_lh_flow,       &m_flow,     LM1 LH1, ALL, COMBO_TERM_SLOW, COMBO_IDLE_SLOW)
 ZMK_COMBO(combo_rh_flow,       &m_flow,     RM1 RH1, ALL, COMBO_TERM_SLOW, COMBO_IDLE_SLOW)
 
