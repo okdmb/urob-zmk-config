@@ -155,6 +155,6 @@ ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(INS)>, <&kp LC(X)>;
 
 
 // if above doesnt compile push this
-ZMK_BEHAVIOR(copy_cut, tap_dance,
+ZMK_BEHAVIOR(copy_cut2, tap_dance,
   tapping-term-ms = <180>;
   bindings = <&kp LC(INS)>, <&kp LC(X);
