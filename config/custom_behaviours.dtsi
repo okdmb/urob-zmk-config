@@ -1,3 +1,4 @@
+
 /* configuration */
 
 #undef COMBO_TERM
@@ -20,19 +21,6 @@
 #define TAPPING_TERM_SHORT 160
 #define PRIOR_IDLE_MS 150
 #define PRIOR_IDLE_SHORT 120
-
-#define MAKE_HRM(NAME, HOLD, TAP, TRIGGER_POS) \
-  NAME: NAME {
-    compatible = "zmk,behavior-hold-tap"; \
-    #binding-cells = <2>; \
-    flavor = "balanced";                       \
-    tapping-term-ms = <TAPPING_TERM_MS>;       \
-    quick-tap-ms = <QUICK_TAP_SHORT>;          \
-    require-prior-idle-ms = <PRIOR_IDLE_MS>;   \
-    hold-trigger-on-release;                   \
-    hold-trigger-key-positions = <TRIGGER_POS>; \
-    bindings = <HOLD>, <TAP>; \
-  }
 
 / {
     behaviors {
@@ -73,8 +61,29 @@
         * Home Row Mods
         * */
 
-        MAKE_HRM(hml, &kp, &kp, KEYS_R THUMBS) // Left-hand HRMs.
-        MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
+        hml: hml {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <TAPPING_TERM_MS>;
+            quick-tap-ms = <QUICK_TAP_SHORT>;
+            require-prior-idle-ms = <PRIOR_IDLE_MS>;
+            hold-trigger-on-release;
+            bindings = <&kp>, <&kp>;
+            hold-trigger-key-positions = <KEYS_R THUMBS>;
+        };
+
+        hmr: hmr {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <TAPPING_TERM_MS>;
+            quick-tap-ms = <QUICK_TAP_SHORT>;
+            require-prior-idle-ms = <PRIOR_IDLE_MS>;
+            hold-trigger-on-release;
+            bindings = <&kp>, <&kp>;
+            hold-trigger-key-positions = <KEYS_L THUMBS>;
+        };
 
         /* thumb shift | backspace */
         th: th {
