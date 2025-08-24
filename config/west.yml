@@ -26,6 +26,9 @@ manifest:
       url-base: https://github.com/urob
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: dsifry
+      url-base: https://github.com/dsifry
+      # https://github.com/dsifry/nice-view-mod. Bongo Cat, including FURIOUS MODE
 
   projects:
     - name: zmk
@@ -45,6 +48,21 @@ manifest:
       path: modules/zmk/tri-state
     - name: zmk-unicode
       path: modules/zmk/unicode
+
+
+
+    # eyelash board config
+    - name: eyelash_corne
+      url: https://github.com/a741725193/zmk-new_corne
+      revision: main
+      path: modules/eyelash_corne
+
+
+      # Display dsifry
+    - name: nice-view-mod
+      remote: dsifry
+      revision: main
+
 
     # Temporarily overload Zephyr until
     # https://github.com/zmkfirmware/zephyr/pull/40 is merged.
