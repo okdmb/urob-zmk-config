@@ -45,8 +45,7 @@ ZMK_MACRO(play_pause, bindings = <&kp C_PP>;)
 
 // LEFT HAND
 // home row
-ZMK_COMBO(combo_capslock,  &kp CAPS,   LM5 LM4, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-ZMK_COMBO(combo_capsword,  &caps_word, LM4 LM3, DEF,     COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_R)
+ZMK_COMBO(combo_capsword,  &caps_word, LM5 LM4, DEF,     COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_R)
 ZMK_COMBO(combo_minus,     &minus,     LM3 LM2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
 ZMK_COMBO(combo_equal,     &equal,     LM2 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_R)
 ZMK_COMBO(combo_under,     &under,     LM1 LM0, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_R)
@@ -54,6 +53,7 @@ ZMK_COMBO(combo_under,     &under,     LM1 LM0, DEF NUM, COMBO_TERM_FAST, COMBO_
 // ZMK_COMBO(combo_numword,   &num_word, LB4 LB3, DEF,  COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
 // top row
+ZMK_COMBO(combo_capslock,  &kp CAPS,  LT5 LT4, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_lt,        &kp LT,    LT4 LT3, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_paren_l,   &kp LPAR,  LT3 LT2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_paren_r,   &kp RPAR,  LT2 LT1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
@@ -70,9 +70,6 @@ ZMK_COMBO(cut,   &kp LC(X),    LB3 LB1,     DEF NUM, COMBO_TERM_FAST, COMBO_IDLE
 ZMK_COMBO(copy,  &kp LC(INS),  LB3 LB2,     DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(paste, &kp LS(INS),  LB2 LB1,     DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
-/* Horizontal combos - right hand */
-/* ZMK_COMBO(bspc,  &kp BSPC,     RT1 RT2,     DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
-/* ZMK_COMBO(del,   &kp DEL,      RT2 RT3,     DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
 
 // vertical lh
 ZMK_COMBO(combo_lh_tab,       &kp TAB,     LT1 LM1, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
@@ -95,6 +92,10 @@ ZMK_COMBO(bspc_word_a,     &bs_word_a,  RM1 RM2, DEF, COMBO_TERM_FAST, COMBO_IDL
 ZMK_COMBO(bspc_word_c,     &bs_word_c,  RM2 RM3, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_L)
 /* ZMK_COMBO(del,             &del,        RM3 RM4, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_L) */
 
+/* Horizontal combos - right hand */
+ZMK_COMBO(bspc,  &kp BSPC,     RT1 RT2,     DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(del,   &kp DEL,      RT2 RT3,     DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+
 // bottom row
 /* ZMK_COMBO(combo_ent,       &kp ENTER,   RB2 RB3, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
 // TODO: here
@@ -102,13 +103,13 @@ ZMK_COMBO(bspc_word_c,     &bs_word_c,  RM2 RM3, DEF, COMBO_TERM_FAST, COMBO_IDL
 
 // media keys
 //
-ZMK_COMBO(vol_up,          &vol_up,     RM1 RT2, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-ZMK_COMBO(vol_dn,          &vol_dn,     RM1 RT2, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-ZMK_COMBO(trk_next,        &trk_next,   RM4 RT3, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-ZMK_COMBO(trk_prev,        &trk_prev,   RM0 RT1, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-ZMK_COMBO(play_pause,      &play_pause, RT0 RT1, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-
-
+/* ZMK_COMBO(vol_up,          &vol_up,     RM1 RT2, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
+/* ZMK_COMBO(vol_dn,          &vol_dn,     RM1 RT2, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
+/* ZMK_COMBO(trk_next,        &trk_next,   RM4 RT3, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
+/* ZMK_COMBO(trk_prev,        &trk_prev,   RM0 RT1, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
+/* ZMK_COMBO(play_pause,      &play_pause, RT0 RT1, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
+/**/
+/**/
 
 
 
