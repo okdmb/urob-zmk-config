@@ -18,7 +18,7 @@ ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;)
 
 ZMK_MACRO(macro_dot_shift, bindings = <&kp DOT &kp SPACE &sk LSHFT>;)
 
-ZMK_MACRO(m_tap_paste, bindings = <&kp LC(V)>;)
+/* ZMK_MACRO(m_tap_paste, bindings = <&kp LC(V)>;) */
 /* ZMK_MACRO(m_tap_copy, bindings = <&kp LC(V)>;) */
 
 
@@ -62,7 +62,7 @@ ZMK_COMBO(combo_gt,        &kp GT,    LT1 LT0, DEF NUM, COMBO_TERM_FAST, COMBO_I
 // bottom row
 ZMK_COMBO(combo_brace_l,   &kp LBRC,  LB4 LB3, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 /* ZMK_COMBO(m_tap_copy,      &m_tap_copy,  LB3 LB2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
-ZMK_COMBO(m_tap_paste,     &m_tap_paste  LB2 LB1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(combo_tap_paste,     &tap_paste,  LB2 LB1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_brace_r,   &kp RBRC,  LB1 LB0, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
 // vertical lh
