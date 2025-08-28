@@ -18,7 +18,7 @@ ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;)
 
 ZMK_MACRO(macro_dot_shift, bindings = <&kp DOT &kp SPACE &sk LSHFT>;)
 
-/* ZMK_MACRO(m_tap_paste, bindings = <&kp LC(V)>;) */
+ZMK_MACRO(tap_paste, bindings = <&kp LC(V)>;)
 /* ZMK_MACRO(m_tap_copy, bindings = <&kp LC(V)>;) */
 
 
