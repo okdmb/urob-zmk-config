@@ -13,10 +13,17 @@
 #
 ---
 include:
-  - board: planck_rev6
-  - board: corneish_zen_v2_left
-  - board: corneish_zen_v2_right
-  - board: glove80_lh
-  - board: glove80_rh
-  - board: eyelash42_lh
-  - board: eyelash42_rh
+  # - board: planck_rev6
+  # - board: corneish_zen_v2_left
+  # - board: corneish_zen_v2_right
+  # - board: glove80_lh
+  # - board: glove80_rh
+
+  - board: eyelash_corne_left
+    shield: nice_view
+  - board: eyelash_corne_right
+    shield: nice_view
+  - board: nice_nano_v2
+    shield: corne_left nice_view_adapter nice_view
+  - board: nice_nano_v2
+    shield: corne_right nice_view_adapter nice_view
