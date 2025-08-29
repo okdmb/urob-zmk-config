@@ -197,18 +197,37 @@ ZMK_CONDITIONAL_LAYER(sys, FN NUM, SYS) // FN + NUM --> SYS.
       ZMK_LAYER(name, LT RT LM RM LB RB LH RH)
 #endif
 
+
+
+// 5 way joystick + encoder
+#define _UP &kp UP
+#define _L_ &kp LEFT
+#define _R_ &kp RIGHT
+#define _DN &kp DOWN
+#define _PP &kp C_PP
+#define _RT &kp RETURN
+
 ZMK_BASE_LAYER(Base,
-//╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
- ___   &kp Q         &kp W         &kp E         &kp R         &kp T       ,   &kp Y         &kp U         &kp I         &kp O         &kp SQT    ___,
-//├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ___   &hml LGUI A   &hml LALT R   &hml LSHFT S  &hml LCTRL T  &kp G       ,   &kp M         &hmr LCTRL N  &hmr RSHFT E  &hmr LALT I   &hmr LGUI O  ___,
-//├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ___   &kp Z         &kp X         &kp C         &kp D         &kp V       ,   &kp K         &kp H         &comma_morph  &dot_morph    &qexcl     ___ ,
-//╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                                            ___  &lt_spc NAV 0 &lt FN RET  ,   SMART_NUM   MAGIC_SHIFT  &bt BT_CLR
-                                              // &lt_spc NAV 0 &lt FN RET  ,   SMART_NUM     MAGIC_SHIFT
-//                                          ╰─────────────┴─────────────╯ ╰─────────────┴─────────────╯
-)
+
+      bindings = <
+      &bt BT_CLR &as LS(F10) Q    &kp W     &as END E          &as LC(LS(Z)) R &kp T       _UP       &kp Y   &kp U  &kp I    &kp O     &kp P      &as RC(RS(ESC)) MINUS
+      &kp A  &hml LALT S   &hml LSHFT D  &hml LCTRL F  &hml LMETA G         _L_ _RT _R_   &as HOME H   &hmr RCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI              &kp SQT
+      &kp LA(TAB) &kp Z  &as DEL X  &kp C  &as LC(LA(LS(V))) V  &as N0 B   _PP _DN       &kp N   &as PG_DN M       &as PG_UP COMMA  &kp DOT &kp SLASH  &as RC(RA(DEL)) EQUAL
+//                                             ___  &lt_spc NAV 0 &lt FN RET  ,   SMART_NUM   MAGIC_SHIFT  &bt BT_CLR
+
+// //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
+//  ___   &kp Q         &kp W         &kp E         &kp R         &kp T       ,   &kp Y         &kp U         &kp I         &kp O         &kp SQT    ___,
+// //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
+//  ___   &hml LGUI A   &hml LALT R   &hml LSHFT S  &hml LCTRL T  &kp G       ,   &kp M         &hmr LCTRL N  &hmr RSHFT E  &hmr LALT I   &hmr LGUI O  ___,
+// //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
+//  ___   &kp Z         &kp X         &kp C         &kp D         &kp V       ,   &kp K         &kp H         &comma_morph  &dot_morph    &qexcl     ___ ,
+// //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
+//                                             ___  &lt_spc NAV 0 &lt FN RET  ,   SMART_NUM   MAGIC_SHIFT  &bt BT_CLR
+//                                               // &lt_spc NAV 0 &lt FN RET  ,   SMART_NUM     MAGIC_SHIFT
+// //                                          ╰─────────────┴─────────────╯ ╰─────────────┴─────────────╯
+// )
+
+
 
 ZMK_BASE_LAYER(Nav,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
