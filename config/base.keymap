@@ -88,7 +88,7 @@ ZMK_HOLD_TAP(mt_end, bindings = <&masked_end>, <&kp>; MT_CORE)
 #define NAV_LEFT  &mt_home 0   LEFT  // Tap: left  | Long-tap: start of line.
 #define NAV_RIGHT &mt_end 0    RIGHT // Tap: right | Long-tap: end   of line.
 #define NAV_UP    &mt LC(HOME) UP    // Tap: up    | Long-tap: start of doc.
-#define NAV_DOWN  &mt LC(END)  DOWN  // Tap: down  | Long-tap: end   of doc.
+#define NAV_DOWN  &mt LC(END)  DOWN  // Tap: down  | Long-tap: end     of doc.
 #define NAV_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
 #define NAV_DEL   &mt LC(DEL)  DEL   // Tap: del   | Long-tap: delete word fwd.
 
@@ -204,11 +204,11 @@ ZMK_BASE_LAYER(Base,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                              ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
  ___   &kp Q         &kp W         &kp E         &kp R         &kp T    ,            &kp UP                  &kp Y         &kp U         &kp I         &kp O      &kp P   &kp SQT    ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ___   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &kp G    ,  &kp LEFT  &kp X   &kp RIGHT     &kp H         &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI  ,
+ ___   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &hml LGUI  G    ,  &kp LEFT  &kp X   &kp RIGHT     &kp H         &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI  ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  ___   &kp Z         &kp X         &kp C         &kp V         &kp B    , &kp X  &kp DOWN              &kp N         &kp M        &comma_morph  &dot_morph    &kp SLASH    &qexcl    ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                                            &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
+                                            &kp RETURN  &lt_spc NAV 0                             &lt FN RET     SMART_NUM   MAGIC_SHIFT
                                               // &lt_spc NAV 0 &lt FN RET  ,   SMART_NUM     MAGIC_SHIFT
 //                                          ╰─────────────┴─────────────╯          ╰─────────────┴─────────────╯
 )
