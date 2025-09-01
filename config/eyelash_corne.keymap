@@ -2,10 +2,10 @@
 #define ZMK_BASE_LAYER(name, LT, RT, LM, RM, LB, RB, LH, RH)                   \
     ZMK_LAYER(                                                                 \
         name,                                                                  \
-                 LT RT                                                         \
-                 LM RM                                                         \
-                 LB RB                                                         \
-                 LH RH                                                         \
+              &none   LT         &none           RT &none                                                        \
+              &none   LM   &none &none &none     RM &none                                                        \
+              &none   LB   &none &none           RB &none                                                        \
+                      LH                         RH                                                         \
     )
 
 #include "zmk-helpers/key-labels/eyelash42.h"
