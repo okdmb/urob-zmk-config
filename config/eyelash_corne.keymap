@@ -5,7 +5,7 @@
               &none   LT         &none           RT &none                                                        \
               &none   LM   &none &none &none     RM &none                                                        \
               &none   LB   &none &none           RB &none                                                        \
-                      LH                         RH                                                         \
+              &none   LH                         RH &none                                                       \
     )
 
 #include "zmk-helpers/key-labels/eyelash42.h"
