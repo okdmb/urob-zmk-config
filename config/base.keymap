@@ -216,7 +216,7 @@ ZMK_BASE_LAYER(Base,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                              ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
  ___   &kp Q         &kp W         &kp E         &kp R         &kp T    ,            &kp UP                  &kp Y         &kp U         &kp I         &kp O      &kp P   &kp SQT    ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ___   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &hml LGUI  G    ,  &kp LEFT  &kp X   &kp RIGHT     &kp H         &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI  ,
+ ___   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &hml LGUI  G    &kp LEFT  &kp X   &kp RIGHT  ,   &kp H         &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI  ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  ___   &kp Z         &kp X         &kp C         &kp V         &kp B    , &kp X  &kp DOWN                &kp N         &kp M        &comma_morph  &dot_morph    &kp SLASH    &qexcl    ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
