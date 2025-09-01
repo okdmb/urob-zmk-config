@@ -218,12 +218,13 @@ ZMK_BASE_LAYER(Base,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  ___   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &hml LGUI  G    ,  &kp LEFT  &kp X   &kp RIGHT     &kp H         &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI  ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ___   &kp Z         &kp X         &kp C         &kp V         &kp B    , &kp X  &kp DOWN              &kp N         &kp M        &comma_morph  &dot_morph    &kp SLASH    &qexcl    ,
+ ___   &kp Z         &kp X         &kp C         &kp V         &kp B    , &kp X  &kp DOWN                &kp N         &kp M        &comma_morph  &dot_morph    &kp SLASH    &qexcl    ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                                            &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
-                                              // &lt_spc NAV 0 &lt FN RET  ,   SMART_NUM     MAGIC_SHIFT
-//                                          ╰─────────────┴─────────────╯          ╰─────────────┴─────────────╯
+                                     NAV 0         &lt_spc  &lt FN RET  ,                                SMART_NUM     MAGIC_SHIFT      NAV_BSPC
+//                                          ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯
 )
+
+                                            // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
 //       &kp GRAVE  &kp EXCL  &kp AT    &kp HASH  &kp DOLLAR &kp PERCENT          &kp V       &kp CARET &kp AMPS &kp STAR &kp UNDER &kp PLUS &kp PIPE
 //       &kp G  &kp ESC   &kp A  &kp S     &kp D    &kp F     ___ ___ ___     &kp H      &kp J     &kp K      &kp L    &kp SEMI  &kp SQT
 //       &kp B  &kp LSHFT &kp Z  &kp X     &kp C    &kp V     ___ ___         &kp N      &kp M     &kp COMMA  &kp DOT  &kp SLASH &kp RET
