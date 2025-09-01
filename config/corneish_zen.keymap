@@ -8,5 +8,7 @@
                  LH RH                                                         \
     )
 
-#include "zmk-helpers/key-labels/eyelash42.h"
-#include "base.keymap" 
+#include "zmk-helpers/key-labels/36.h"
+#include "base.keymap"
+
+/{ chosen { zmk,physical-layout = &foostan_corne_5col_layout; }; };
