@@ -220,10 +220,9 @@ ZMK_BASE_LAYER(Base,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  ___   &kp Z         &kp X         &kp C         &kp V         &kp B    , &kp X  &kp DOWN                &kp N         &kp M        &comma_morph  &dot_morph    &kp SLASH    &qexcl    ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                                     &kp X      &lt_spc     &lt FN RET  ,                                SMART_NUM     MAGIC_SHIFT      &kp X
+                                     &kp X   &lt_spc NAV 0     &lt FN RET  ,                                SMART_NUM     MAGIC_SHIFT      &kp X
 //                                          ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯
 )
-
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
 //       &kp GRAVE  &kp EXCL  &kp AT    &kp HASH  &kp DOLLAR &kp PERCENT          &kp V       &kp CARET &kp AMPS &kp STAR &kp UNDER &kp PLUS &kp PIPE
 //       &kp G  &kp ESC   &kp A  &kp S     &kp D    &kp F     ___ ___ ___     &kp H      &kp J     &kp K      &kp L    &kp SEMI  &kp SQT
