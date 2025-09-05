@@ -19,8 +19,46 @@
 #define SYS 4
 #define MOUSE 5
 
-#define XXX &none
+// Special Aliases
+
 #define ___ &trans
+#define XXX &none
+
+// composite mod keys
+#define MEH   LC(LA(LSHFT))
+#define HYPER LC(LS(LG(LALT)))
+
+// left outer row keys
+#define GRV_HYP &mt HYPER GRAVE
+#define ESC_MEH &mt MEH ESC
+
+// Switch program by taskbar position
+
+#define T_1 &kp LC(LG(N1))
+#define T_2 &kp LC(LG(N2))
+#define T_3 &kp LC(LG(N3))
+#define T_4 &kp LC(LG(N4))
+#define T_5 &kp LC(LG(N5))
+#define T_6 &kp LC(LG(N6))
+#define T_7 &kp LC(LG(N7))
+#define T_8 &kp LC(LG(N8))
+#define T_9 &kp LC(LG(N9))
+#define T_0 &kp LC(LG(N0))
+
+// Switch monitor layout
+
+#define M_1 &kp LC(LG(LA(N1)))
+#define M_2 &kp LC(LG(LA(N2)))
+#define M_3 &kp LC(LG(LA(N3)))
+#define M_4 &kp LC(LG(LA(N4)))
+#define M_5 &kp LC(LG(LA(N5)))
+#define M_6 &kp LC(LG(LA(N6)))
+#define M_7 &kp LC(LG(LA(N7)))
+#define M_8 &kp LC(LG(LA(N8)))
+#define M_9 &kp LC(LG(LA(N9)))
+#define M_0 &kp LC(LG(LA(N0)))
+
+
 
 /* Global defaults */
 
@@ -91,15 +129,6 @@ ZMK_HOLD_TAP(mt_end, bindings = <&masked_end>, <&kp>; MT_CORE)
 #define NAV_DOWN  &mt LC(END)  DOWN  // Tap: down  | Long-tap: end   of doc.
 #define NAV_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
 #define NAV_DEL   &mt LC(DEL)  DEL   // Tap: del   | Long-tap: delete word fwd.
-
-// composite mod keys
-#define MEH   LC(LA(LSHFT))
-#define HYPER LC(LS(LG(LALT)))
-
-// left outer row keys
-#define GRV_HYP &mt HYPER GRAVE
-#define ESC_MEH &mt MEH ESC
-
 
 // Mask CTRL on left/right hold to avoid accidental jumps to start/end of doc.
 #define MASK_MODS(NAME, MODS, BINDING)                                         \
@@ -248,7 +277,7 @@ ZMK_BASE_LAYER(Base,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &swapper   &kp Z       &mt DEL X        &kp C         &kp V         &mt 0 B     &kp N2  &kp DOWN       ,         &kp N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                                     SMART_NUM   &lt_spc NAV 0   &lt FN RET ,                           SMART_NUM   MAGIC_SHIFT     NAV_BSPC    
+                                 &lt FN RET    &lt_spc NAV 0   SMART_NUM ,                               MAGIC_SHIFT     NAV_BSPC     SMART_NUM   
 //                                          ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                      &qexcl
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
