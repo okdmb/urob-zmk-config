@@ -243,7 +243,7 @@ ZMK_BASE_LAYER(Base,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &kp G      &kp LEFT  &bt BT_CLR    &kp RIGHT ,    &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- &swapper   &kp Z       &mt DEL X        &kp C         &kp V         &mt 0 B     &kp N2  &kp DOWN       ,         &kp N         &mt PG_DN M        &mt PG_UP comma  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL  &qexcl    ,
+ &swapper   &kp Z       &mt DEL X        &kp C         &kp V         &mt 0 B     &kp N2  &kp DOWN       ,         &kp N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL  &qexcl    ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
                                      SMART_NUM   &lt_spc NAV 0   &lt FN RET ,                           SMART_NUM   MAGIC_SHIFT     NAV_BSPC    
 //                                          ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                      &qexcl
