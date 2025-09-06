@@ -250,7 +250,7 @@ ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;)
 ZMK_CONDITIONAL_LAYER(sys, FN NUM, SYS) // FN + NUM --> SYS.
 
 #ifndef ZMK_BASE_LAYER
-  #define ZMK_BASE_LAYER(name LT RT LM RM LB RB LH RH)                 \
+  #define ZMK_BASE_LAYER(name LT, RT, LM, RM, LB, RB, LH, RH)                 \
       ZMK_LAYER(name, LT RT LM RM LB RB LH RH)
 #endif
 
@@ -271,13 +271,13 @@ ZMK_CONDITIONAL_LAYER(sys, FN NUM, SYS) // FN + NUM --> SYS.
 
 ZMK_BASE_LAYER(Base,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                              ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
- GRV_HYP &mt LS(F10) Q    &kp W     &mt END E    &kp R         &kp T                &kp UP                  &kp Y         &kp U         &kp I         &kp O      &kp P   &mt RC(RS(ESC)) MINUS   
+ GRV_HYP &mt LS(F10) Q    &kp W     &mt END E    &kp R         &kp T                &kp UP ,                 &kp Y         &kp U         &kp I         &kp O      &kp P   &mt RC(RS(ESC)) MINUS   ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &kp G      &kp LEFT  &bt BT_CLR    &kp RIGHT     &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT 
+ ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &kp G      &kp LEFT  &bt BT_CLR    &kp RIGHT ,    &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt 0 B     &kp N2  &kp DOWN                &kp N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL 
+ &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt 0 B     &kp N2  &kp DOWN       ,         &kp N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                                 &lt FN RET    &lt_spc NAV 0   SMART_NUM                                MAGIC_SHIFT     NAV_BSPC     SMART_NUM   
+                                 &lt FN RET    &lt_spc NAV 0   SMART_NUM ,                               MAGIC_SHIFT     NAV_BSPC     SMART_NUM   
 //                                          ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                      &qexcl
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
