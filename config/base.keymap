@@ -273,7 +273,7 @@ ZMK_BASE_LAYER(Base,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                              ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
  GRV_HYP &mt LS(F10) Q    &kp W     &mt END E    &kp R         &kp T                &kp UP ,                 &kp Y         &kp U         &kp I         &kp O      &kp P   &mt RC(RS(ESC)) MINUS   ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &kp G      &kp LEFT  &bt BT_CLR    &kp RIGHT ,    &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT ,
+ ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &hml LGUI G      &kp LEFT  &bt BT_CLR    &kp RIGHT ,    &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt 0 B     &kp N2  &kp DOWN       ,         &kp N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
