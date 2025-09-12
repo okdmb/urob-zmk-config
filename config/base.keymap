@@ -240,8 +240,14 @@ ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;)
 // #define BSL_HYP  &mt HYPER BACKSLASH
 // #define SLS_MEH  &mt MEH SLASH
 // #define RET_SFT  &mt LSHIFT RETURN
-
-
+    behaviors {
+        tap_flip_komorebic: tap_flip_komorebic {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TAP_FLIP_KOMOREBIC";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&kp RS(RA(F17))>, <&kp RA(RS(F18))>, <&none>;
+        };
 
 
 
@@ -341,7 +347,7 @@ ZMK_BASE_LAYER(Sys,
 //╰─────────╯  ╰─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤  ╰──────╯        ╰──────╯         ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────╯ ╰─────────╯
                                                 ___           ___           ___       ,                                         ___           ___           ___                                             
 //                                         ╰─────────────┴─────────────┴─────────────╯                                   ╰─────────────┴─────────────┴─────────────╯
-)
+) 
 
 
 
