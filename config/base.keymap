@@ -277,13 +277,7 @@ ZMK_BASE_LAYER(Base,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt 0 B     &kp N2  &kp DOWN       ,         &kp N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-<<<<<<< HEAD
                                   SMART_NUM   &lt_spc NAV 0   &lt FN RET ,                                NAV_BSPC     MAGIC_SHIFT     SMART_NUM
-||||||| efcef63 (encoder rgb, mouse scrl , volume)
-                                  SMART_NUM   &lt_spc NAV 0   &lt FN RET ,                               MAGIC_SHIFT     NAV_BSPC     SMART_NUM
-=======
-                                  SMART_NUM   &lt_spc NAV 0   &lt FN RET ,                               MAGIC_SHIFT     NAV_BSPC     SMART_NUM   
->>>>>>> parent of efcef63 (encoder rgb, mouse scrl , volume)
 //                                          ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                      &qexcl
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
