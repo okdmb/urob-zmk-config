@@ -222,14 +222,14 @@ ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(INS)>, <&kp LC(X)>;
 
 // [TODO: github.com/c2keesey/zmk-config-corne-2/blob/main/config/base.keymap]
 
-// // Copy all (Cmd+A, Cmd+C)
-// ZMK_MACRO(copy_all, bindings = <&kp LG(A) &kp LG(C)>; wait-ms = <5>; tap-ms = <3>;)
+// Copy all (Cmd+A, Cmd+C)
+ZMK_MACRO(copy_all, bindings = <&kp LC(A) &kp LC(C)>; wait-ms = <5>; tap-ms = <3>;)
 //
 // ZMK_TAP_DANCE(copy_all_td, bindings = <&kp LG(C)>, <&copy_all>;
 //               tapping-term-ms = <200>;)
 //
-// // Paste all (Cmd+A, Cmd+V) 
-// ZMK_MACRO(paste_all, bindings = <&kp LG(A) &kp LG(V)>; wait-ms = <5>; tap-ms = <3>;)
+// Paste all (Cmd+A, Cmd+V) 
+ZMK_MACRO(paste_all, bindings = <&kp LC(A) &kp LC(V)>; wait-ms = <5>; tap-ms = <3>;)
 //
 // ZMK_TAP_DANCE(paste_all_td, bindings = <&kp LG(V)>, <&paste_all>;
 //               tapping-term-ms = <200>;)
