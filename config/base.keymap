@@ -308,12 +308,6 @@ ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;)
 // #define RET_SFT  &mt LSHIFT RETURN
 
 
-// Text manipulation
-#define SELECT_ALL &kp LG(A)
-#define FIND       &kp LG(F)
-#define REPLACE    &kp LG(LA(F))
-
-
 /* Keymap */
 
 ZMK_CONDITIONAL_LAYER(sys, FN NUM, SYS) // FN + NUM --> SYS.
