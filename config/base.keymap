@@ -296,6 +296,7 @@ ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q>;)
 #define PIN_WIN   &kp LG(LC(LS(Q)))       // Pin window across desktops.
 #define PIN_APP   &kp LG(LC(LS(A)))       // Pin application across desktops.
 #define DSK_MGR   &kp LA(GRAVE)           // Desktop manager.
+#define TSK_MGR   &kp LC(LS(ESC))         // Task manager
 #define VOL_DOWN  &hmr RSHFT C_VOL_DN
 
 // David Lee (main-termux-gemini)  [TODO: clean up]
