@@ -304,8 +304,10 @@ ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q>;)
 #define DSK_MGR   &kp LA(GRAVE)           // Desktop manager.
 #define TSK_MGR   &kp LC(LS(ESC))         // Task manager
 #define VOL_DOWN  &hmr RSHFT C_VOL_DN
-
-
+#define VOL_UP    &hmr RSHFT C_VOL_UP
+#define MUTE      &hmr RSHFT C_MUTE
+#define REP       &key_repeat
+#define lt_swap_rep    &lt SWAP REP            // Layer &key_repeat
 
 /* Keymap */
 
