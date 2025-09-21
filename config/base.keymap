@@ -334,7 +334,8 @@ ZMK_CONDITIONAL_LAYER(sys, FN NUM, SYS) // FN + NUM --> SYS.
 ZMK_BASE_LAYER(Base,
                //[TODO: macro :q - look up saved keymaps]
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                              ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
- GRV_HYP &mt LS(F10) Q    &kp W     &mt END E    &mt LS(F10) R         &kp T                &kp UP ,                 &kp Y         &kp U         &kp I         &kp O      &kp P   &mt TSK_MGR MINUS   ,
+ GRV_HYP &mt LS(F10) Q    &kp W     &mt END E    &mt LS(F10) R         &kp T                &kp UP ,                 &kp Y         &kp U         &kp I         &kp O      &kp P   &mt LC(LS(ESC)) MINUS   ,
+
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &lt DESK G      &kp LEFT  &bt BT_CLR    &kp RIGHT ,    &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
