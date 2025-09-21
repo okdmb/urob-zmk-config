@@ -293,7 +293,7 @@ ZMK_MACRO(leader_sft, bindings = <&sk LSHFT &leader>;)
 ZMK_MACRO(m_flow, bindings = <&to 0 &kp LS(LA(LC(LG(SPACE))))>;)
 
 // vim quit
-ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q>;)
+ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q &kp RET>;)
 
 // Misc aliases. [TODO: clean up]
 #define CANCEL    &kp K_CANCEL            // Cancel caps-word & auto-layers.
@@ -426,7 +426,7 @@ ZMK_BASE_LAYER(Mouse,
 
 
 
-ZMK_BASE_LAYER(Swap,
+ZMK_BASE_LAYER(SWAP,
 //╭─────────╮  ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                  ╭──────╮         ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────╮
      ___           &m_quit           &kp LA(F4)        &kp LG(E)           ___           TSK_MGR                     ___  ,               ___           ___           ___           ___           ___          ___   ,
 //├─────────┤  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤           ╭──────┼──────┼──────╮  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────┤
