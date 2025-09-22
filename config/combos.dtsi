@@ -15,7 +15,7 @@
 
 /* Horizontal combos - left hand */
 ZMK_COMBO(quit,   &m_quit,      LT4 LT3,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-ZMK_COMBO(esc,   &kp ESC,      LT3 LT2,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+// ZMK_COMBO(esc,   &kp ESC,      LT3 LT2,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(mouse, &smart_mouse, LT2 LT1,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
 // Combos overlapping HRMs are set up as hold-taps themselves to allow for instantaneous
@@ -34,9 +34,8 @@ ZMK_COMBO(pasteall, &paste_all,   LB2 LB1,     DEF NAV NUM, COMBO_TERM_SLOW, COM
 /* Horizontal combos - right hand */
 //. [TODO: integrate NAV_BSPC ?]
 ZMK_COMBO(del,   &kp DEL,      RT1 RT2,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-
-ZMK_COMBO(bspc,  &kp BSPC,     RM1 RM2,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-/* ZMK_COMBO(lpar,  &lpar_lt,     RM1 RM2,     DEF     NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, RS(LCTRL),    KEYS_L) */
+ZMK_COMBO(bspc,  &kp BSPC,     RT2 RT2,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(lpar,  &lpar_lt,     RM1 RM2,     DEF     NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, RS(LCTRL),    KEYS_L)
 ZMK_COMBO(rpar,  &rpar_gt,     RM2 RM3,     DEF     NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, RS(LALT),     KEYS_L)
 /* ZMK_COMBO(lt,    &kp LT,       RM1 RM2,         NAV    , COMBO_TERM_FAST, COMBO_IDLE_FAST) */
 ZMK_COMBO(gt,    &kp GT,       RM2 RM3,         NAV    , COMBO_TERM_FAST, COMBO_IDLE_FAST)
@@ -77,8 +76,8 @@ ZMK_COMBO(pipe,  &kp PIPE,     RM3 RB3,     DEF NAV NUM, COMBO_TERM_SLOW, COMBO_
 
 // FLow launcher macro
 
-ZMK_COMBO(c_lh_flow,       &m_flow,     LM1 LH1, ALL, COMBO_TERM_SLOW, COMBO_IDLE_SLOW)
-ZMK_COMBO(c_rh_flow,       &m_flow,     RM1 RH1, ALL, COMBO_TERM_SLOW, COMBO_IDLE_SLOW)
+ZMK_COMBO(lh_flow,       &m_flow,     LM1 LH1, ALL, COMBO_TERM_SLOW, COMBO_IDLE_SLOW)
+ZMK_COMBO(rh_flow,       &m_flow,     RM1 RH1, ALL, COMBO_TERM_SLOW, COMBO_IDLE_SLOW)
 
 
 

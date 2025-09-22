@@ -304,8 +304,10 @@ ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q &kp RET>;)
 #define DSK_MGR   &kp LA(GRAVE)           // Desktop manager.
 #define TSK_MGR   &kp LC(LS(ESC))         // Task manager
 #define VOL_DOWN  &hmr RSHFT C_VOL_DN
-
-
+#define VOL_UP    &hmr RSHFT C_VOL_UP
+#define MUTE      &hmr RSHFT C_MUTE
+#define REP       &key_repeat
+#define lt_swap_rep    &lt SWAP REP            // Layer &key_repeat
 
 /* Keymap */
 
@@ -332,7 +334,6 @@ ZMK_CONDITIONAL_LAYER(sys, FN NUM, SYS) // FN + NUM --> SYS.
 
 
 ZMK_BASE_LAYER(Base,
-               //[TODO: macro :q - look up saved keymaps]
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                              ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
  GRV_HYP &mt LS(F10) Q    &kp W     &mt END E    &mt LS(F10) R         &kp T                &kp UP ,                 &kp Y         &kp U         &kp I         &kp O      &kp P   &mt LC(LS(ESC)) MINUS   ,
 
@@ -341,7 +342,7 @@ ZMK_BASE_LAYER(Base,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt N0 B     &kp N2  &kp DOWN       ,         &mt HOME N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                    SMART_NUM            &lt_spc NAV 1    &lt SWAP BSPC ,                                   MAGIC_SHIFT  NAV_BSPC   &lt FN RET  
+                    SMART_NUM            &lt_spc NAV 0    lt_swap_rep,                                   MAGIC_SHIFT  NAV_BSPC   &lt FN RET  
 //  [TODO: LH smart_num lt_spc macro(lt_swap keyrepeat)    RH magic_shift NAV_BSPC  macro(lt_fn smart_mousse) ]                                        ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                   
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
