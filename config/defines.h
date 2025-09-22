@@ -4,6 +4,63 @@
 
 // https://github.com/davidlee/zmk-config-2/blob/main/config/defines.h
 
+// Special Aliases
+
+#define ___ &trans
+#define XXX &none
+
+// composite mod keys
+#define MEH   LC(LA(LSHFT))
+#define HYPER LC(LS(LG(LALT)))
+
+// left outer row keys
+#define ESC_MEH &mt MEH ESC
+#define GRV_HYP &mt HYPER GRAVE
+
+// [TODO: clean up] David Lee (check main-termux-gemini)  
+
+// // right outer row keys
+// #define BSL_HYP  &mt HYPER BACKSLASH
+// #define SLS_MEH  &mt MEH SLASH
+// #define RET_SFT  &mt LSHIFT RETURN
+// Switch program by taskbar position
+
+#define T_1 &kp LC(LG(N1))
+#define T_2 &kp LC(LG(N2))
+#define T_3 &kp LC(LG(N3))
+#define T_4 &kp LC(LG(N4))
+#define T_5 &kp LC(LG(N5))
+#define T_6 &kp LC(LG(N6))
+#define T_7 &kp LC(LG(N7))
+#define T_8 &kp LC(LG(N8))
+#define T_9 &kp LC(LG(N9))
+#define T_0 &kp LC(LG(N0))
+
+// Switch monitor layout
+
+#define M_1 &kp LC(LG(LA(N1)))
+#define M_2 &kp LC(LG(LA(N2)))
+#define M_3 &kp LC(LG(LA(N3)))
+#define M_4 &kp LC(LG(LA(N4)))
+#define M_5 &kp LC(LG(LA(N5)))
+#define M_6 &kp LC(LG(LA(N6)))
+#define M_7 &kp LC(LG(LA(N7)))
+#define M_8 &kp LC(LG(LA(N8)))
+#define M_9 &kp LC(LG(LA(N9)))
+#define M_0 &kp LC(LG(LA(N0)))
+
+
+
+
+
+
+
+
+
+
+
+
+
 // 5 way joystick + encoder
 #define _UP &kp UP
 #define _L_ &kp LEFT
@@ -22,18 +79,18 @@
 #define PS_BRK    &kp PAUSE_BREAK
 #define PRINT_SCR &kp PAUSE_BREAK
 
+// Connections
+
 // sys
 #define _EP_OFF &ext_power EP_OFF
 #define _EP_ON  &ext_power EP_ON
 
-// BLE / OUTPUT
 // management
 #define TOG_OUT &out OUT_TOG
 #define USB_OUT &out OUT_USB
 #define BT_OUT  &out OUT_BLE
 #define CLR_CH  &bt BT_CLR
 #define CLR_ALL &bt BT_CLR_ALL
-
 
 // channels
 #define BT_CH0 &bt BT_SEL 0
@@ -55,3 +112,4 @@
 #define BRI_DN  &rgb_ug RGB_BRD // brightness down
 #define FX_NEXT &rgb_ug RGB_EFF // next rgb effect
 #define FX_PREV &rgb_ug RGB_EFR // prev rgb effect
+
