@@ -302,7 +302,7 @@ ZMK_BASE_LAYER(BASE,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt N0 B     &kp N2  &kp DOWN       ,         &mt HOME N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                    SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  &lt_bspc NUM 0   &lt FN RET  
+                    SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  &lt NUM_BSPC 0   &lt FN RET  
 //  [TODO: LH smart_num lt_spc macro(lt_swap keyrepeat)    RH magic_shift NAV_BSPC  macro(lt_fn smart_mousse) ]                                        ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                   
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
