@@ -217,6 +217,11 @@ SIMPLE_MORPH(spc_morph, SFT, &kp SPACE, &dot_spc)
 ZMK_MACRO(dot_spc, bindings = <&kp DOT &kp SPACE &sk LSHFT>; wait-ms = <0>;
           tap-ms = <5>;)
 
+// Layer &key_repeat
+ZMK_HOLD_TAP(lt_krp, bindings = <&mo>, <&key_repeat>; flavor = "balanced";
+             tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
+
+
 // Tap: backspace | Lshft + tap: delete | Rshft + tap: shift-delete.
 ZMK_MOD_MORPH(bs_del, bindings = <&kp BSPC>, <&kp DEL>;
               mods = <(MOD_LSFT|MOD_RSFT)>; keep-mods = <MOD_RSFT>;)
@@ -306,8 +311,6 @@ ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q &kp RET>;)
 #define VOL_DOWN  &hmr RSHFT C_VOL_DN
 #define VOL_UP    &hmr RSHFT C_VOL_UP
 #define MUTE      &hmr RSHFT C_MUTE
-#define REP       &key_repeat
-#define lt_swap_rep    &lt SWAP REP            // Layer &key_repeat
 
 /* Keymap */
 
@@ -342,7 +345,7 @@ ZMK_BASE_LAYER(Base,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt N0 B     &kp N2  &kp DOWN       ,         &mt HOME N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                    SMART_NUM            &lt_spc NAV 0    lt_swap_rep,                                   MAGIC_SHIFT  NAV_BSPC   &lt FN RET  
+                    SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  NAV_BSPC   &lt FN RET  
 //  [TODO: LH smart_num lt_spc macro(lt_swap keyrepeat)    RH magic_shift NAV_BSPC  macro(lt_fn smart_mousse) ]                                        ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                   
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
