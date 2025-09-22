@@ -23,8 +23,8 @@
 // #define BSL_HYP  &mt HYPER BACKSLASH
 // #define SLS_MEH  &mt MEH SLASH
 // #define RET_SFT  &mt LSHIFT RETURN
-// Switch program by taskbar position
 
+// Switch program by taskbar position
 #define T_1 &kp LC(LG(N1))
 #define T_2 &kp LC(LG(N2))
 #define T_3 &kp LC(LG(N3))
@@ -37,7 +37,6 @@
 #define T_0 &kp LC(LG(N0))
 
 // Switch monitor layout
-
 #define M_1 &kp LC(LG(LA(N1)))
 #define M_2 &kp LC(LG(LA(N2)))
 #define M_3 &kp LC(LG(LA(N3)))
