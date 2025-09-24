@@ -1,3 +1,7 @@
+
+
+
+
 #include <behaviors.dtsi>
 #include <behaviors/num_word.dtsi> // Requires zmk-auto-layer module.
 #include <behaviors/unicode.dtsi> // Requires zmk-unicode module.
@@ -6,6 +10,11 @@
 #ifdef CONFIG_WIRELESS
   #include <dt-bindings/zmk/bt.h>
   #include <dt-bindings/zmk/outputs.h>
+
+#include "defines.h"
+#include "leader.dtsi"
+#include "mouse.dtsi"
+#include "layers.h"
 
   #define _BT_SEL_KEYS_                                                        \
       &bt BT_SEL 3 &bt BT_SEL 2 &bt BT_SEL 1 &bt BT_SEL 0 &bt BT_CLR
@@ -59,12 +68,7 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
 
 /* Definitions. combos, leader key sequences, mouse emulation */
 
-#include "defines.h"
 #include "combos.dtsi" // Must be sourced after HRM-combo hack.
-#include "leader.dtsi"
-#include "mouse.dtsi"
-
-#include "layers.h"
 
 /* Nav cluster */
 
@@ -86,6 +90,8 @@ ZMK_HOLD_TAP(mt_end, bindings = <&masked_end>, <&kp>; MT_CORE)
 #define NAV_DOWN  &mt LC(END)  DOWN  // Tap: down  | Long-tap: end   of doc.
 #define NAV_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
 #define NAV_DEL   &mt LC(DEL)  DEL   // Tap: del   | Long-tap: delete word fwd.
+
+#define NUM_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
 
 // Mask CTRL on left/right hold to avoid accidental jumps to start/end of doc.
 #define MASK_MODS(NAME, MODS, BINDING)                                         \
@@ -165,6 +171,12 @@ ZMK_MACRO(dot_spc, bindings = <&kp DOT &kp SPACE &sk LSHFT>; wait-ms = <0>;
 
 // Layer &key_repeat
 ZMK_HOLD_TAP(lt_krp, bindings = <&mo>, <&key_repeat>; flavor = "balanced";
+             tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
+
+#define NUM_SPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
+
+// Layer &num_bspc
+ZMK_HOLD_TAP(lt_bspc, bindings = <&mo>, <&kp BSPC>; flavor = "balanced";
              tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
 
 
@@ -290,11 +302,11 @@ ZMK_BASE_LAYER(BASE,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                              ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
  GRV_HYP &mt LS(F10) Q    &kp W     &mt END E    &mt LS(F10) R         &kp T                &kp UP ,                 &kp Y         &kp U         &kp I         &kp O      &kp P   &mt LC(LS(ESC)) MINUS   ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
- ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &lt DESK G      &kp LEFT  &kp 0    &kp RIGHT ,    &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT ,
+ ESC_MEH   &hml LGUI A   &hml LALT S   &hml LSHFT D  &hml LCTRL F  &lt DESK G      &kp LEFT  &lt_bspc NUM  &kp RIGHT ,    &mt HOME H          &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LGUI SEMI   &kp SQT ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt N0 B     &kp N2  &kp DOWN       ,         &mt HOME N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                    SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  NAV_BSPC   &lt FN RET  
+                    SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  &lt NUM_BSPC 0   &lt FN RET  
 //  [TODO: LH smart_num lt_spc macro(lt_swap keyrepeat)    RH magic_shift NAV_BSPC  macro(lt_fn smart_mousse) ]                                        ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                   
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
@@ -343,7 +355,7 @@ ZMK_BASE_LAYER(NUM,
 //├─────────┤  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤    ╭──────╮ ╰──────┼──────┼──────╯  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────┤
       ___           ___           ___           ___           ___           ___             ___              ___  ,               ___           ___           ___           ___           ___          ___    ,
 //╰─────────╯  ├────────────┴─────────────┼─────────────┼─────────────┼─────────────┤  ╰──────╯         ╰──────╯          ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────╯ ╰─────────╯
-                                                ___           ___           ___       ,                                         ___           ___           ___                                             
+                                              ___           ___       ___  ,                                               CANCEL       CANCEL          CANCEL
 //                                        ╰─────────────┴─────────────┴─────────────╯                                   ╰─────────────┴─────────────┴─────────────╯
 )
 
@@ -380,13 +392,13 @@ ZMK_BASE_LAYER(MOUSE,
 
 
 ZMK_BASE_LAYER(SWAP,
-//╭─────────╮  ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                  ╭──────╮         ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────╮
-     ___           &m_quit           &kp LA(F4)        &kp LG(E)           ___           TSK_MGR                     ___  ,               ___           ___           ___           ___           ___          ___   ,
-//├─────────┤  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤           ╭──────┼──────┼──────╮  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────┤
-     ___           T_1           T_2           T_3           T_4           T_5                     ___    ___    ___  ,        T_6           T_7           T_8           T_9           T_0          ___   ,
-//├─────────┤  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤  ╭──────╮ ╰──────┼──────┼──────╯  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────┤
-     ___           ___           ___           ___           ___           ___           ___              ___  ,               ___           ___           ___           ___           ___          ___   ,
-//╰─────────╯  ╰─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤  ╰──────╯        ╰──────╯         ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────╯ ╰─────────╯
+// ╭─────────╮  ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮                  ╭──────╮         ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────╮
+   &bootloader      &m_quit           &kp LA(F4)        &kp LG(E)           ___           TSK_MGR                     ___  ,               ___           ___           ___           ___           ___          ___   ,
+// ├─────────┤  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤           ╭──────┼──────┼──────╮  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────┤
+   &sys_reset       T_1           T_2           T_3           T_4           T_5                     ___    ___    ___  ,        T_6           T_7           T_8           T_9           T_0          ___   ,
+// ├─────────┤  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤  ╭──────╮ ╰──────┼──────┼──────╯  ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────┤
+   &bt BT_CLR_ALL    ___           ___           ___           ___           ___           ___              ___  ,               ___           ___           ___           ___           ___          ___   ,
+// ╰─────────╯  ╰─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤  ╰──────╯        ╰──────╯         ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────╯ ╰─────────╯
                                                ___           ___           ___       ,                                         ___           ___           ___                                             
 //                                         ╰─────────────┴─────────────┴─────────────╯                                   ╰─────────────┴─────────────┴─────────────╯
 )
