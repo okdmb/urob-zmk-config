@@ -91,7 +91,7 @@ ZMK_HOLD_TAP(mt_end, bindings = <&masked_end>, <&kp>; MT_CORE)
 #define NAV_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
 #define NAV_DEL   &mt LC(DEL)  DEL   // Tap: del   | Long-tap: delete word fwd.
 
-#define NUM_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
+// #define NUM_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
 
 // Mask CTRL on left/right hold to avoid accidental jumps to start/end of doc.
 #define MASK_MODS(NAME, MODS, BINDING)                                         \
@@ -173,11 +173,11 @@ ZMK_MACRO(dot_spc, bindings = <&kp DOT &kp SPACE &sk LSHFT>; wait-ms = <0>;
 ZMK_HOLD_TAP(lt_krp, bindings = <&mo>, <&key_repeat>; flavor = "balanced";
              tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
 
-#define NUM_SPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
-
-// Layer &num_bspc
-ZMK_HOLD_TAP(lt_bspc, bindings = <&mo>, <&kp BSPC>; flavor = "balanced";
-             tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
+// #define NUM_SPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd.
+//
+// // Layer &num_bspc
+// ZMK_HOLD_TAP(lt_bspc, bindings = <&mo>, <&kp BSPC>; flavor = "balanced";
+//              tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
 
 
 // Tap: backspace | Lshft + tap: delete | Rshft + tap: shift-delete.
@@ -306,7 +306,9 @@ ZMK_BASE_LAYER(BASE,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
  &lt NAV LA(TAB)   &kp Z       &mt DEL X        &kp C         &kp V         &mt N0 B     &kp N2  &kp DOWN       ,         &mt HOME N         &mt PG_DN M        &mt PG_UP COMMA  &dot_morph    &kp SLASH  &mt RC(RA(DEL)) EQUAL ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤                              ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
-                    SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  &lt NUM_BSPC 0   &lt FN RET  
+
+                    SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  NAV_BSPC   &lt FN RET  
+                    // SMART_NUM            &lt_spc NAV 0    &lt_krp SWAP 0,                                   MAGIC_SHIFT  &lt NUM_BSPC 0   &lt FN RET  
 //  [TODO: LH smart_num lt_spc macro(lt_swap keyrepeat)    RH magic_shift NAV_BSPC  macro(lt_fn smart_mousse) ]                                        ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                   
 )
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
