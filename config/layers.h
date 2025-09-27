@@ -1,4 +1,4 @@
-#define DEF 0
+#define BASE 0
 #define NAV 1
 #define FN 2
 #define NUM 3
