@@ -25,7 +25,19 @@ ZMK_COMBO(quit,   &m_quit,      LT4 LT3,     DEF NAV NUM, COMBO_TERM_FAST, COMBO
 // 8-argument version of ZMK_COMBO defined in base.keymap.
 // ZMK_COMBO(tab,   &hml LS(LALT)TAB, LM3 LM2, DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 // ZMK_COMBO(tab,   &kp TAB, LM3 LM2, DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-//
+
+// sourced from gemini fork - using macro may not be needed
+
+ZMK_MACRO(vol_dn, bindings = <&kp C_VOL_DN>;)
+ZMK_MACRO(vol_up, bindings = <&kp C_VOL_UP>;)
+ZMK_MACRO(trk_next, bindings = <&kp C_NEXT>;)
+ZMK_MACRO(trk_prev, bindings = <&kp C_PREV>;)
+ZMK_MACRO(play_pause, bindings = <&kp C_PP>;)
+
+ZMK_MACRO(bs_word_a, bindings = <&kp LA(BSPC)>;)
+ZMK_MACRO(bs_word_c, bindings = <&kp LC(BSPC)>;)
+
+
 //. [TODO: integrate NAV_BSPC ?]
 
 /* #define NAV_BSPC  &mt LC(BSPC) BSPC  // Tap: bspc  | Long-tap: delete word bwd. */
