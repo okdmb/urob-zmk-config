@@ -41,8 +41,8 @@ ZMK_MACRO(bs_word_c, bindings = <&kp LC(BSPC)>;)
 /* // sourced from stionvman fork -- */
 /* // make homerow combos tap-only (so HRMs can be chorded instantaneously) */
 /* #define HRC_TAB    &hml         LS(LALT) TAB */
-#define HRC_LPAR   &hmr         RS(LCTRL) LPAR
-#define HRC_RPAR   &hmr         RS(LALT) RPAR
+/* #define HRC_LPAR   &hmr         RS(LCTRL) LPAR */
+/* #define HRC_RPAR   &hmr         RS(LALT) RPAR */
 
 
 //. [TODO: integrate NAV_BSPC ?]
