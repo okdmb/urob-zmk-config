@@ -143,39 +143,9 @@ ZMK_TRI_STATE(swapper, bindings = <&kt LALT>, <&kp TAB>, <&kt LALT>;
   ZMK_MOD_MORPH(NAME, mods = <(MOD_L##MOD | MOD_R##MOD)>;                      \
                 bindings = <BINDING1>, <BINDING2>;)
 
- :TODO /* ------------------------ zmk-config-bsag ------------------------ */
-
-//// zmk-config-bsag - prep for hml MEH HYP on LB2 LB1 hmr RB1 RB2
-//// special HRMs for the right meh key, as it involves a modmorph
-//MAKE_HRM(hmr_meh, &kp, &comma_morph, KEYS_L THUMBS)
-//// MAKE_HRM(hmr_lpar, &kp, &lpar, KEYS_L THUMBS)    // "    "   "   "
-//// MAKE_HRM(hmr_rpar, &kp, &rpar, KEYS_L THUMBS)    // "    "   "   "
-//
-//// mod_morph keys
-//// tap: qmark | shift + tap: excl
-//ZMK_BEHAVIOR(qexcl, mod_morph,
-//    bindings = <&kp QMARK>, <&kp EXCL>;
-//    mods = <(MOD_LSFT|MOD_RSFT)>;
-//)
-//
-//// tap: comma | shift + tap: semicolon 
-//ZMK_BEHAVIOR(comma_morph, mod_morph,
-//    bindings = <&kp COMMA>, <&kp SEMICOLON>;
-//    mods = <(MOD_LSFT|MOD_RSFT)>;
-//)
-//
-//// tap: dot | shift + tap: colon 
-//ZMK_BEHAVIOR(dot_morph, mod_morph,
-//    bindings = <&kp DOT>, <&kp COLON>;
-//    mods = <(MOD_LSFT|MOD_RSFT)>;
-//)
-////
-
 /* ------------------------ zmk-config-bsag ------------------------ */
-U
-/* ------------------------ zmk-config-bsag ------------------------ */
+// TODO: IMPLEMENT zmk-config-bsag - prep for hml MEH HYP on LB2 LB1 hmr RB1 RB2
 
-//// zmk-config-bsag - prep for hml MEH HYP on LB2 LB1 hmr RB1 RB2
 //// special HRMs for the right meh key, as it involves a modmorph
 //MAKE_HRM(hmr_meh, &kp, &comma_morph, KEYS_L THUMBS)
 //// MAKE_HRM(hmr_lpar, &kp, &lpar, KEYS_L THUMBS)    // "    "   "   "
