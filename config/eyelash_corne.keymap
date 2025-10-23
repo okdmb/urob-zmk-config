@@ -6,6 +6,7 @@
                     LM   RM                                                   \
                     LB   RB                                                   \
                     LH   RH                                                  \
+           &kp LGUI LH   RH &smart_mouse                                      \
     )
 
 #include "zmk-helpers/key-labels/eyelash42.h"
