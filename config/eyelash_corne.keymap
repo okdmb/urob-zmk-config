@@ -45,7 +45,7 @@
                         FN_ESC  NUM_SPC  CTL_TAB               NAV_KEY BS_SFT &to DEF
        >;
 
-      sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+      sensor-bindings = <&inc_dec_kp &kp UP &kp DOWN>;
     };
 
     /*************************
