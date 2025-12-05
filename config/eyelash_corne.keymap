@@ -26,6 +26,14 @@
     bindings = <&rgb_ug RGB_BRI>, <&rgb_ug RGB_BRD>;
   };
 
+  scroll_encoder: scroll_encoder {
+    compatible = "zmk,behavior-sensor-rotate";
+    label = "scroll_encoder";
+    #sensor-binding-cells = <0>;
+    bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+    tap-ms = <5>;
+   };
+
   /* layout */
 
   keymap {
@@ -45,7 +53,7 @@
                         FN_ESC  NUM_SPC  CTL_TAB               NAV_KEY BS_SFT &to DEF
        >;
 
-      sensor-bindings = <&inc_dec_kp &kp UP &kp DOWN>;
+      sensor-bindings = <&scroll_encoder>;
     };
 
     /*************************
