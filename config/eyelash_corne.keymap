@@ -45,7 +45,7 @@
                         FN_ESC  NUM_SPC  CTL_TAB               NAV_KEY BS_SFT &to DEF
        >;
 
-      sensor-bindings = <&inc_dec_kp _UP _DN>;
+      sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
     };
 
     /*************************
@@ -93,7 +93,7 @@
 
       bindings = <
       &kp GRAVE XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
-      &kp ESC   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_C WH_R   XXX   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp DEL
+      &kp ESC   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_C WH_R   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp RET &kp DEL
       XXX       _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        XXX   XXX      XXX      XXX      XXX       &kp INS
                                      &mo FN     &kp SPACE   ___                      XXX   &kp BSPC ___
       >;
