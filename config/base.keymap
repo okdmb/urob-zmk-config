@@ -301,19 +301,19 @@ ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q &kp RET>;)
 
   /* encoder behaviours */
 
-  rgb_encoder: rgb_encoder {
-    compatible = "zmk,behavior-sensor-rotate";
-    #sensor-binding-cells = <0>;
-    bindings = <&rgb_ug RGB_BRI>, <&rgb_ug RGB_BRD>;
-  };
-
-  scroll_encoder: scroll_encoder {
-    compatible = "zmk,behavior-sensor-rotate";
-    label = "scroll_encoder";
-    #sensor-binding-cells = <0>;
-    bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
-    tap-ms = <5>;
-   };
+  // rgb_encoder: rgb_encoder {
+  //   compatible = "zmk,behavior-sensor-rotate";
+  //   #sensor-binding-cells = <0>;
+  //   bindings = <&rgb_ug RGB_BRI>, <&rgb_ug RGB_BRD>;
+  // };
+  //
+  // scroll_encoder: scroll_encoder {
+  //   compatible = "zmk,behavior-sensor-rotate";
+  //   label = "scroll_encoder";
+  //   #sensor-binding-cells = <0>;
+  //   bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+  //   tap-ms = <5>;
+  //  };
 
 /* Keymap */
 
