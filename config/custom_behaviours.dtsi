@@ -108,7 +108,7 @@ ZMK_TAP_DANCE(num_dance, bindings = <&num_word NUM>, <&sl NUM>;
 /*         <LT1 LT2 LH0 LH1 RT1 RT2 RT3 RM0 RM1 RM2 RM3 RM4 RB1 RB2 RB3 RH0 RH1>; */
 /*     ignored-layers = <MOUSE NAV FN>;) */
 /**/
-/* /* Custom behaviors */ */
+/* /* Custom behaviors */
 /**/
 /* // Alt+Tab swapper, requires tri-state module. */
 /* ZMK_TRI_STATE(swapper, bindings = <&kt LALT>, <&kp TAB>, <&kt LALT>; */
