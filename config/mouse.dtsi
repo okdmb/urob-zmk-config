@@ -61,4 +61,6 @@
 #define WH_D &msc SCRL_DOWN
 #define WH_L &msc SCRL_LEFT
 #define WH_R &msc SCRL_RIGHT
-#define MS_C &mkp LCLK
+#define MS_LC &mkp LCLK
+#define MS_RC &mkp RCLK
+#define MS_MC &mkp MCLK

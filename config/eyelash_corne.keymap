@@ -135,10 +135,10 @@
       display-name = "Mouse";
 
       bindings = <
-      &kp GRAVE XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
-      &kp ESC   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_C WH_R   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp RET &kp DEL
-      XXX       _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        XXX   XXX      XXX      XXX      XXX       &kp INS
-                                     &mo FN     &kp SPACE   ___                      XXX   &kp BSPC ___
+      &kp GRAVE XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME MS_U &kp END   ___   &to GAM
+      &kp ESC   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_C WH_R   WH_L        MS_L        MS_D         MS_R       WH_R     ___
+      XXX       _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        XXX   WH_D       WH_U      XXX      XXX       &kp INS
+                                     &mo FN     &kp SPACE   ___                      MS_LC   MS_RC MS_MC
       >;
 
       sensor-bindings = <&inc_dec_kp PG_DN PG_UP>;
