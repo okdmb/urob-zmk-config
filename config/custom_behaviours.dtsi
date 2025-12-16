@@ -101,18 +101,18 @@ ZMK_HOLD_TAP(smart_num, bindings = <&mo>, <&num_dance>; flavor = "balanced";
 ZMK_TAP_DANCE(num_dance, bindings = <&num_word NUM>, <&sl NUM>;
               tapping-term-ms = <200>;)
 
-// Smart-mouse, requires tri-state module.
-ZMK_TRI_STATE(
-    smart_mouse, bindings = <&tog MOUSE>, <&none>, <&tog MOUSE>;
-    ignored-key-positions =
-        <LT1 LT2 LH0 LH1 RT1 RT2 RT3 RM0 RM1 RM2 RM3 RM4 RB1 RB2 RB3 RH0 RH1>;
-    ignored-layers = <MOUSE NAV FN>;)
-
-/* Custom behaviors */
-
-// Alt+Tab swapper, requires tri-state module.
-ZMK_TRI_STATE(swapper, bindings = <&kt LALT>, <&kp TAB>, <&kt LALT>;
-              ignored-key-positions = <LT2 RT2 RM1 RM2 RM3>;)
+/* // Smart-mouse, requires tri-state module. */
+/* ZMK_TRI_STATE( */
+/*     smart_mouse, bindings = <&tog MOUSE>, <&none>, <&tog MOUSE>; */
+/*     ignored-key-positions = */
+/*         <LT1 LT2 LH0 LH1 RT1 RT2 RT3 RM0 RM1 RM2 RM3 RM4 RB1 RB2 RB3 RH0 RH1>; */
+/*     ignored-layers = <MOUSE NAV FN>;) */
+/**/
+/* /* Custom behaviors */ */
+/**/
+/* // Alt+Tab swapper, requires tri-state module. */
+/* ZMK_TRI_STATE(swapper, bindings = <&kt LALT>, <&kp TAB>, <&kt LALT>; */
+/*               ignored-key-positions = <LT2 RT2 RM1 RM2 RM3>;) */
 
 // Define mod-morph with a *single* mod trigger for less repetition.
 #define SIMPLE_MORPH(NAME, MOD, BINDING1, BINDING2)                            \
