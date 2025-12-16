@@ -47,10 +47,10 @@
       display-name = "Base";
 
       bindings = <
-      GRV_HYP &mt LA(F4) Q  &kp W  &mt END E  &mt LS(F10) R  &kp T       _UP       &kp Y   &mt PG_DN U  &mt PG_UP I    &kp O     &kp P  BSL_HYP
-      ESC_MEH          ESC_MEH ESC_MEH ESC_MEH ESC_MEH              &kp G   _L_ _RT _R_   &mt HOME H   ESC_MEH ESC_MEH ESC_MEH ESC_MEH                  SLS_MEH
+      GRV_HYP &mt LA(F4) Q &kp W &mt END E &mt LS(F10) R  &kp T       _UP       &kp Y   &mt PG_DN U  &mt PG_UP I    &kp O     &kp P  BSL_HYP
+      ESC_MEH     _HOME_ROW_MODS_LEFT_   &kp G                    _L_ _RT _R_   &mt HOME H   _HOME_ROW_MODS_RIGHT_                SLS_MEH
       CMP_SFT &kp Z  &kp X  &kp C  &kp V   &mt N0 B              _PP _DN        &kp N         &mt PG_DN M        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
-                        FN_ESC  NUM_SPC  CTL_TAB               NAV_KEY   MAGIC_SHIFT    &to DEF
+                        FN_ESC  NUM_SPC  CTL_TAB                                NAV_KEY   MAGIC_SHIFT    &to DEF
        >;
 /* BS_SFT */
       sensor-bindings = <&scroll_encoder>;
