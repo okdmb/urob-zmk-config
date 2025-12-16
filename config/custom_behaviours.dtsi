@@ -90,7 +90,9 @@ ZMK_ADAPTIVE_KEY(
       max-prior-idle-ms = <1200>;
       strict-modifiers;
     };)
-
+&caps_word { // Mods deactivate caps-word, requires PR #1451. [TODO: rebase]
+  /delete-property/ ignore-modifiers;
+};
 
 /* ------------------------ zmk-config-bsag ------------------------ */
 
@@ -136,9 +138,6 @@ ZMK_BEHAVIOR(mo_sk, hold_tap,
     quick-tap-ms = <QUICK_TAP_SHORT>; // tap-then-tap-and-hold for space / backspace
 )
 
-&caps_word { // Mods deactivate caps-word, requires PR #1451. [TODO: rebase]
-  /delete-property/ ignore-modifiers;
-};
 
 //
 // Tap Dance keys :: GAMING
