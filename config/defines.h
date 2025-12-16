@@ -18,7 +18,6 @@
 #define FN_ESC   &lt FN ESCAPE
 #define NUM_SPC  &lt NUM SPACE
 #define CTL_TAB  &mt LCTRL TAB
-#define FN_ESC &lt FN ESC
 
 // #define NAV_KEY &mo NAV
 //
