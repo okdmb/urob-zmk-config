@@ -134,7 +134,7 @@ ZMK_TAP_DANCE(num_dance, bindings = <&num_word NUM>, <&sl NUM>;
               tapping-term-ms = <200>;)
 
 // Smart-mouse, requires tri-state module.
-#define SMART_MOUSE &smart_mouse MOUSE 0
+/* #define SMART_MOUSE &smart_mouse MOUSE 0 */
 ZMK_TRI_STATE(
     smart_mouse, bindings = <&tog MOUSE>, <&none>, <&tog MOUSE>;
     ignored-key-positions =
