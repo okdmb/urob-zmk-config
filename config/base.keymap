@@ -17,3 +17,4 @@
 #include "combos.dtsi"
 #include "leader.dtsi"
 #include "mouse.dtsi"
+#include "encoder.dtsi"
