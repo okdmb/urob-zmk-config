@@ -11,3 +11,11 @@
 
 #include "zmk-helpers/key-labels/eyelash42.h"
 #include "base.keymap"
+
+/ {
+    sensors {
+        compatible = "zmk,keymap-sensors";
+        sensors = <&encoder>;
+        triggers-per-rotation = <20>;
+    };
+};
