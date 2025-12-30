@@ -354,7 +354,7 @@ ZMK_BASE_LAYER(DEF,
 //  [TODO: LH smart_num lt_spc macro(lt_swap keyrepeat)    RH magic_shift NAV_BSPC  macro(lt_fn smart_mousse) ]                                        ╰─────────────┴─────────────╯                              ╰─────────────┴─────────────╯                   
 
       >;
-      sensor-bindings = <rgb_encoder>;
+      sensor-bindings = <&rgb_encoder>;
 );
                                             // &kp RETURN  &lt_spc NAV 0   ,                          &lt FN RET     SMART_NUM   MAGIC_SHIFT
 //       &kp GRAVE  &kp EXCL  &kp AT    &kp HASH  &kp DOLLAR &kp PERCENT          &kp V       &kp CARET &kp AMPS &kp STAR &kp UNDER &kp PLUS &kp PIPE
@@ -381,7 +381,7 @@ ZMK_BASE_LAYER(NAV,
                                               ___           ___       ___  ,                                               ___            ___           CANCEL
 //                                          ╰─────────────┴─────────────╯                                               ╰─────────────┴─────────────╯
       >;
-      sensor-bindings = <rgb_encoder>;
+      sensor-bindings = <&rgb_encoder>;
 );
 
 ZMK_BASE_LAYER(FN,
@@ -396,7 +396,7 @@ ZMK_BASE_LAYER(FN,
 //                            ╰─────────────┴─────────────┴─────────────╯                                             ╰─────────────┴─────────────┴─────────────╯
 
       >;
-      sensor-bindings = <rgb_encoder>;
+      sensor-bindings = <&rgb_encoder>;
 );
 
 ZMK_BASE_LAYER(NUM,
@@ -410,7 +410,7 @@ ZMK_BASE_LAYER(NUM,
                                               ___           ___       ___  ,                                               CANCEL       CANCEL          CANCEL
 //                                        ╰─────────────┴─────────────┴─────────────╯                                   ╰─────────────┴─────────────┴─────────────╯
       >;
-      sensor-bindings = <rgb_encoder>;
+      sensor-bindings = <&rgb_encoder>;
 );
 
 ZMK_BASE_LAYER(SYS,
@@ -424,7 +424,7 @@ ZMK_BASE_LAYER(SYS,
                                                 ___           ___           ___       ,                                         ___           ___           ___                                             
 //                                         ╰─────────────┴─────────────┴─────────────╯                                   ╰─────────────┴─────────────┴─────────────╯
       >;
-      sensor-bindings = <rgb_encoder>;
+      sensor-bindings = <&rgb_encoder>;
 );
 
 
@@ -442,7 +442,7 @@ ZMK_BASE_LAYER(MOUSE,
                                                 ___           ___           ___       ,                                  U_WH_U        U_WH_D       ___       
 //                                         ╰─────────────┴─────────────┴─────────────╯                                   ╰─────────────┴─────────────┴─────────────╯
       >;
-      sensor-bindings = <rgb_encoder>;
+      sensor-bindings = <&rgb_encoder>;
 );
 
 
@@ -460,7 +460,7 @@ ZMK_BASE_LAYER(SWAP,
                                                ___           ___           ___       ,                                         ___           ___           ___                                             
 //                                         ╰─────────────┴─────────────┴─────────────╯                                   ╰─────────────┴─────────────┴─────────────╯
       >;
-      sensor-bindings = <rgb_encoder>;
+      sensor-bindings = <&rgb_encoder>;
 );
 
 // ZMK_BASE_LAYER(DESK,
