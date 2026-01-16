@@ -489,6 +489,7 @@ ZMK_BASE_LAYER(swap_layer,
 
 
 //
+//
 &def_layer { sensor-bindings = <&rgb_encoder>; };
 &nav_layer { sensor-bindings = <&rgb_encoder>; };
 &fn_layer { sensor-bindings = <&rgb_encoder>; };
