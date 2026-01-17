@@ -9,3 +9,10 @@ draw/base.yaml
 
 .gemini/
 gha-creds-*.json
+.github/commands
+.github/workflows
+GEMINI.md
+Justfile
+Justfile
+changes.md
+Justfile
