@@ -84,7 +84,7 @@
 
       bindings = <
       &kp GRAVE  &kp EXCL  &kp N7    &kp N8  &kp N9 &kp PERCENT          MS_U      &kp CARET &kp N7 &kp N8 &kp N9 &kp PLUS &kp PIPE
-      &kp ESC    &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6     ———        MS_L MS_LC MS_R  ———  &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   &kp SLASH
+      &kp ESC    &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6     XXX        MS_L MS_LC MS_R  XXX  &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   &kp SLASH
       &caps_word &kp TILDE &kp N1 &kp N2 &kp N3   &kp LBKT      ___    MS_D      &kp RBKT  &kp N1 &kp N2  &kp N3 &kp DOT  &kp ENTER
                                      &kp TAB   &kp SPC    ___                            ___       ___      &kp DOT
       >;
