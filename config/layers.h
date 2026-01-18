@@ -7,4 +7,6 @@
 #define FN  4
 #define MOUSE 5
 #define TOOLS 6
-#define SYS 7
+#define SWAP 7
+#define WM 8
+#define SYS 9

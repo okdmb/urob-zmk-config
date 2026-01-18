@@ -161,6 +161,56 @@
       sensor-bindings = <&rgb_encoder>;
     };
 
+    /*************************
+     * SWAP: Swap Programs by Taskbar position
+     *************************/
+
+    swap_layer {
+      display-name = "SWAP";
+
+      bindings = <
+    XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX
+                XXX XXX XXX              XXX XXX XXX
+      >;
+
+      sensor-bindings = <&rgb_encoder>;
+    };
+
+    /*************************
+     * WM: Windows Manager
+     *************************/
+
+    wm_layer {
+      display-name = "WM";
+
+      bindings = <
+    XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX
+                XXX XXX XXX              XXX XXX XXX
+      >;
+
+      sensor-bindings = <&rgb_encoder>;
+    };
+
+    /* /************************* */
+    /*  * TOOLS: Global Tools */
+    /*  *************************/ */
+    /**/
+    /* tools_layer { */
+    /*   display-name = "TOOLS"; */
+    /**/
+    /*   bindings = < */
+    /* XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX */
+    /* XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX */
+    /* XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX */
+    /*             XXX XXX XXX              XXX XXX XXX */
+    /*   >; */
+    /**/
+    /*   sensor-bindings = <&rgb_encoder>; */
+    /* }; */
 
     /*************************
      * SYS: System - bluetooth, power, etc
