@@ -145,6 +145,24 @@
     };
 
     /*************************
+     * TOOLS: Global Tools
+     *************************/
+
+    tools_layer {
+      display-name = "TOOLS";
+
+      bindings = <
+    XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX  &kp RC(RS(ESC))
+    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
+    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX   &kp RC(RA(DELETE))
+                XXX XXX XXX              XXX XXX XXX
+      >;
+
+      sensor-bindings = <&rgb_encoder>;
+    };
+
+
+    /*************************
      * SYS: System - bluetooth, power, etc
      *************************/
 

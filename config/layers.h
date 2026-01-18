@@ -6,4 +6,5 @@
 #define NAV 3
 #define FN  4
 #define MOUSE 5
-#define SYS 6
+#define TOOLS 6
+#define SYS 7
