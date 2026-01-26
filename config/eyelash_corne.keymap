@@ -82,7 +82,7 @@
 
       bindings = <
       ___    XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
-      ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   XXX     WH_L MS_LC WH_R   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp RET &kp DEL
+      ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   &kp BSPC     WH_L MS_LC WH_R   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp RET &kp DEL
       ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        XXX   XXX      XXX      XXX      XXX       &kp INS
                                      &mo FN     &kp SPACE   ___                      XXX   &kp BSPC ___
       >;
@@ -98,10 +98,10 @@
       display-name = "Fn";
 
       bindings = <
-      ___     PRINT_SCR  PS_BRK  &kp INS  &kp DEL  &kp K_CANCEL     ___       XXX       XXX     XXX     &kp F11  &kp F12  ___
-      ___     &kp F1     &kp F2  &kp F3   &kp F4   &kp F5       ___ ___ ___   &kp F6    &kp F7  &kp F8  &kp F9   &kp F10  ___
-      ___     _UNDO      _CUT    _COPY    _PASTE   _REDO        ___ ___       XXX       XXX     XXX     XXX      XXX      ___
-                                     ___      ___      ___                        &mo NAV   ___     ___
+      ___     PRINT_SCR  PS_BRK  &kp INS  &kp DEL  &kp K_CANCEL     ___       &kp F10   &kp F7  &kp F8  &kp F9   ___  ___
+      ___     ___        ___     ___      ___      ___          ___ ___ ___   &kp F11   &kp F4  &kp F5  &kp F6   ___  ___
+      ___     _UNDO      _CUT    _COPY    _PASTE   _REDO        ___ ___       &kp F12   &kp F1  &kp F2  &kp F3   ___  ___
+                                     ___      ___      ___                        &mo NAV   ___   ___
       >;
 
       sensor-bindings = <&rgb_encoder>;
