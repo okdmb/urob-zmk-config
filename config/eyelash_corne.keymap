@@ -81,7 +81,7 @@
       display-name = "Nav";
 
       bindings = <
-      ___    XXX        XXX       XXX        K_APP         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
+      ___    XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
       ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   &kp BSPC     WH_L MS_LC WH_R   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp RET &kp DEL
       ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        XXX   XXX      XXX      XXX      XXX       &kp INS
                                      &mo FN     &kp SPACE   ___                      XXX   &kp BSPC ___
