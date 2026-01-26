@@ -49,7 +49,7 @@
       bindings = <
       GRV_HYP &mt LA(F4) Q &kp W &mt END E &mt LS(F10) R  &kp T       _UP       &kp Y   &mt PG_DN U  &mt PG_UP I    &kp O     &kp P  BSL_HYP
       ESC_MEH &hml LMETA A  &hml LALT S   &hml LSHFT D  &hml  LCTRL F  &kp G   _L_ _RT _R_   &mt HOME H   &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI  SLS_MEH
-      &lt TOOLS LA(TAB) &kp Z  &kp X  &kp C  &kp V   &mt N0 B              _PP _DN        &kp N         &mt PG_DN M        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
+      ___ &kp Z  &kp X  &kp C  &kp V   &mt N0 B              _PP _DN        &kp N         &mt PG_DN M        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
                          FN_AT NAV_SPC WM_KR                    NAV_BSPC MAGIC_SHIFT SMART_NUM
        >;
 /* FN_ESC NUM_SPC CTL_TAB BS_SFT */
