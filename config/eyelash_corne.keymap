@@ -132,10 +132,9 @@
       display-name = "TOOLS";
 
       bindings = <
-
     ___  &kp LS(LG(LC(LA(Q))))  &kp LA(F4)  &kp LG(LC(LA(E)))   &kp LC(F24)   &mt N3 LS(LA(LC(LG(T))))     ___     ___     ___       ___      ___      &kp LG(LC(LA(P)))    &kp RC(RS(ESC))
-    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
-    XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX   &kp RC(RA(DELETE))
+    ___    &kp LG(LC(LA(T)))      &kp F24     &kp LS(F24)               &kp LG(LC(LA(F)))        &kp LG(LC(LA(G)))      ___    ___           ___  &kp LG(LC(LA(H)))  &kp LG(LEFT)  &kp LG(DOWN)       &kp LG(UP)  &kp LG(RIGHT)  ___
+    ___  &kp LG(X)       ___      &kp LG(LC(LA(C)))         &kp LS(LC(V))            &mt N3 LS(LA(LC(LG(B))))    ___      ___  ___             ___              ___             ___      ___    &kp RC(RA(DEL))
                 XXX XXX XXX              XXX XXX XXX
       >;
 
