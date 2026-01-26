@@ -11,18 +11,8 @@
 #define _HOME_ROW_MODS_RIGHT_  &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI
 
 // composite mod keys
-#define MEH   LC(LA(LSHFT))
 #define HYPER LC(LS(LG(LALT)))
-
-// thumbs
-#define FN_ESC   &lt FN ESCAPE
-#define NUM_SPC  &lt NUM SPACE
-#define CTL_TAB  &mt LCTRL TAB
-
-// #define NAV_KEY &mo NAV
-//
-#define NAV_KEY &mo_sk NAV LSHFT
-#define BS_SFT  &th LSHIFT BACKSPACE
+#define MEH   LC(LA(LSHFT))
 
 // left outer row keys
 #define GRV_HYP &mt HYPER GRAVE
@@ -33,6 +23,39 @@
 #define BSL_HYP  &mt HYPER BACKSLASH
 #define SLS_MEH  &mt MEH SLASH
 #define RET_SFT  &mt LSHIFT RETURN
+
+// thumbs
+#define FN_ESC   &lt FN ESCAPE
+#define NUM_SPC  &lt NUM SPACE
+#define CTL_TAB  &mt LCTRL TAB
+
+// #define NAV_KEY &mo NAV
+#define NAV_KEY &mo_sk NAV LSHFT
+#define BS_SFT  &th LSHIFT BACKSPACE
+
+// Switch program by taskbar position
+#define T_1 &kp LC(LG(N1))
+#define T_2 &kp LC(LG(N2))
+#define T_3 &kp LC(LG(N3))
+#define T_4 &kp LC(LG(N4))
+#define T_5 &kp LC(LG(N5))
+#define T_6 &kp LC(LG(N6))
+#define T_7 &kp LC(LG(N7))
+#define T_8 &kp LC(LG(N8))
+#define T_9 &kp LC(LG(N9))
+#define T_0 &kp LC(LG(N0))
+
+// Switch monitor layout
+#define M_1 &kp LC(LG(LA(N1)))
+#define M_2 &kp LC(LG(LA(N2)))
+#define M_3 &kp LC(LG(LA(N3)))
+#define M_4 &kp LC(LG(LA(N4)))
+#define M_5 &kp LC(LG(LA(N5)))
+#define M_6 &kp LC(LG(LA(N6)))
+#define M_7 &kp LC(LG(LA(N7)))
+#define M_8 &kp LC(LG(LA(N8)))
+#define M_9 &kp LC(LG(LA(N9)))
+#define M_0 &kp LC(LG(LA(N0)))
 
 // 5 way joystick + encoder
 #define _UP &kp UP
