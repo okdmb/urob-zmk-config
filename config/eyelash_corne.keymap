@@ -132,9 +132,9 @@
       display-name = "TOOLS";
 
       bindings = <
-    ___  &kp LS(LG(LC(LA(Q))))  &kp LA(F4)  &kp LG(LC(LA(E)))   &kp LC(F24)   &mt N3 LS(LA(LC(LG(T))))     ___     ___     ___       ___      ___      &kp LG(LC(LA(P)))    &kp RC(RS(ESC))
-    ___    &kp LG(LC(LA(T)))      &kp F24     &kp LS(F24)               &kp LG(LC(LA(F)))        &kp LG(LC(LA(G)))      ___    ___           ___  &kp LG(LC(LA(H)))  &kp LG(LEFT)  &kp LG(DOWN)       &kp LG(UP)  &kp LG(RIGHT)  ___
-    ___  &kp LG(X)       ___      &kp LG(LC(LA(C)))         &kp LS(LC(V))            &mt N3 LS(LA(LC(LG(B))))    ___      ___  ___             ___              ___             ___      ___    &kp RC(RA(DEL))
+      ___  &kp LS(LG(LC(LA(Q))))  &kp LA(F4)  &kp LG(LC(LA(E)))   &kp LC(F24)   &mt N3 LS(LA(LC(LG(T))))     ___     ___     ___       ___      ___      &kp LG(LC(LA(P)))    &kp RC(RS(ESC))
+      ___  &kp LG(LC(LA(T)))      &kp F24     &kp LS(F24)   &kp LG(LC(LA(F)))        &kp LG(LC(LA(G)))      ___    ___           ___  &kp LG(LC(LA(H)))  &kp LG(LEFT)  &kp LG(DOWN)       &kp LG(UP)  &kp LG(RIGHT)  ___
+      ___  &kp LG(X)       ___    &kp LG(LC(LA(C)))         &kp LS(LC(V))            &mt N3 LS(LA(LC(LG(B))))    ___      ___  ___             ___              ___             ___      ___    &kp RC(RA(DEL))
                       &mt LC(LA(LS(M))) C_PREV  &mt C_MUTE C_PP  &mt LS(LG(LA(LC(F11)))) C_NEXT           &kp F24   &kp RS(F24)  &kp LG(LC(LA(H)))
       >;
 
@@ -149,9 +149,9 @@
       display-name = "SWAP";
 
       bindings = <
-    XXX M_1  M_2  M_3  M_4  M_5       ___      M_6  M_7  M_8  M_9  M_0 XXX
-    ___ T_1  T_2  T_3  T_4  T_5  ___  ___  ___ T_6  T_7  T_8  T_9  T_0   ___
-    XXX XXX XXX XXX XXX XXX      ___ ___       XXX XXX XXX XXX XXX XXX
+      XXX M_1  M_2  M_3  M_4  M_5       ___      M_6  M_7  M_8  M_9  M_0 XXX
+      ___ T_1  T_2  T_3  T_4  T_5  ___  ___  ___ T_6  T_7  T_8  T_9  T_0   ___
+      XXX XXX XXX XXX XXX XXX      ___ ___       XXX XXX XXX XXX XXX XXX
                 XXX XXX XXX                    XXX XXX XXX
       >;
 
@@ -166,9 +166,9 @@
       display-name = "WM";
 
       bindings = <
-    ___    ___    &kp LA(F15)          ___              &kp LC(LA(LS(F20)))  &kp F21                  &kp LA(F15)  ___   &kp LG(LEFT)  &kp LG(DOWN)      &kp LG(UP) &kp LG(RIGHT)  &kp RC(RS(ESC))
-    &kp ESC      &hml LWIN LA(F13)  &hml LALT LA(F14)    &hml LSHFT LC(F13)  &hml LCTRL LC(F22)   &hml LWIN LG(TAB)   ___  ___  ___ &kp LA(F14)  &kp F13  &hmr RCTRL F14   &hmr RSHFT F15       &hmr RALT F22    &to 0
-    &bt BT_CLR   &bt BT_NXT         &kp LC(LS(LA(F17)))  ___              &kp LC(LS(V))        ___       ___       &kp LA(F13)  ___   &kp RS(RA(F17))  &kp RS(RA(F18))      &kp F19          &kp F20          &kp RC(RA(DEL))
+      ___    ___    &kp LA(F15)          ___              &kp LC(LA(LS(F20)))  &kp F21                  &kp LA(F15)  ___   &kp LG(LEFT)  &kp LG(DOWN)      &kp LG(UP) &kp LG(RIGHT)  &kp RC(RS(ESC))
+      &kp ESC      &hml LWIN LA(F13)  &hml LALT LA(F14)    &hml LSHFT LC(F13)  &hml LCTRL LC(F22)   &hml LWIN LG(TAB)   ___  ___  ___ &kp LA(F14)  &kp F13  &hmr RCTRL F14   &hmr RSHFT F15       &hmr RALT F22    &to 0
+      &bt BT_CLR   &bt BT_NXT         &kp LC(LS(LA(F17)))  ___              &kp LC(LS(V))        ___       ___       &kp LA(F13)  ___   &kp RS(RA(F17))  &kp RS(RA(F18))      &kp F19          &kp F20          &kp RC(RA(DEL))
                                     &kp F21   &kp F21    &key_repeat            &kp LA(F22)  &to 0    &lt 6 RA(F4)
       >;
 
@@ -203,10 +203,10 @@
     /*   display-name = "WM"; */
     /**/
     /*   bindings = < */
-    /* XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX */
-    /* XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX */
-    /* XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX */
-    /*             XXX XXX XXX              XXX XXX XXX */
+    /*   XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX */
+    /*   XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX */
+    /*   XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX */
+    /*               XXX XXX XXX              XXX XXX XXX */
     /*   >; */
     /**/
     /*   sensor-bindings = <&rgb_encoder>; */
