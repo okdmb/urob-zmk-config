@@ -87,7 +87,6 @@
 #define CLR_CH  &bt BT_CLR
 #define CLR_ALL &bt BT_CLR_ALL
 
-
 // channels
 #define BT_CH0 &bt BT_SEL 0
 #define BT_CH1 &bt BT_SEL 1
