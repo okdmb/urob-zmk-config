@@ -44,7 +44,7 @@
      *************************/
 
     default_layer {
-      display-name = "Base";
+      display-name = "BASE";
 
       bindings = <
       GRV_HYP &mt LA(F4) Q &kp W &mt END E &mt LS(F10) R  &kp T       _UP       &kp Y   &mt PG_DN U  &mt PG_UP I    &kp O     &kp P  BSL_HYP
@@ -61,7 +61,7 @@
      *************************/
 
     num_layer {
-      display-name = "Num";
+      display-name = "NUM";
 
       bindings = <
       ___   &kp EXCL  &kp N7    &kp N8  &kp N9 &kp PERCENT          MS_U      &kp CARET &kp N7 &kp N8 &kp N9 &kp PLUS &kp PIPE
@@ -78,7 +78,7 @@
      *************************/
 
     nav_layer {
-      display-name = "Nav";
+      display-name = "NAV";
 
       bindings = <
       ___    XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
@@ -95,7 +95,7 @@
      *************************/
 
     function_layer {
-      display-name = "Fn";
+      display-name = "FN";
 
       bindings = <
       ___     PRINT_SCR  PS_BRK  &kp INS  &kp DEL  &kp K_CANCEL     ___       &kp F10   &kp F7  &kp F8  &kp F9   ___  ___
@@ -112,7 +112,7 @@
      *************************/
 
     mouse_layer {
-      display-name = "Mouse";
+      display-name = "MOUSE";
 
       bindings = <
       ___   XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME MS_U &kp END   ___   &to GAM
@@ -167,7 +167,7 @@
 
       bindings = <
     XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
-    XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
+    &kp ESC      &hml LWIN LA(F13)  &hml LALT LA(F14)    &hml LSHFT LC(F13)  &hml LCTRL LC(F22)   &hml LWIN LG(TAB)   ___  ___  ___ &kp LA(F14)  &kp F13  &hmr RCTRL F14   &hmr RSHFT F15       &hmr RALT F22    &to 0
     XXX XXX XXX XXX XXX XXX ___ ___      XXX XXX XXX XXX XXX XXX
                 XXX XXX XXX              XXX XXX XXX
       >;
@@ -180,7 +180,7 @@
      *************************/
 
     gaming_layer {
-      display-name = "Gaming";
+      display-name = "GAMING";
 
       // QUERTY, but adjusted for columnar stagger so WASD is in the ESDF position
 
@@ -199,7 +199,7 @@
      *************************/
 
     sys_layer {
-      display-name = "Sys";
+      display-name = "SYS";
 
       bindings = <
       XXX  CLR_ALL     CLR_CH   BT_OUT    USB_OUT    TOG_OUT        ___       TOG_RGB         FX_PREV       BRI_DN       BRI_UP   FX_NEXT &kp C_POWER
