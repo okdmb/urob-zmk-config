@@ -26,6 +26,7 @@
 
 // thumbs
 #define FN_ESC   &lt FN ESCAPE
+#define FN_AT    &lt FN LA(TAB)
 #define NUM_SPC  &lt NUM SPACE
 #define CTL_TAB  &mt LCTRL TAB
 
