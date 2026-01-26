@@ -25,6 +25,8 @@ ZMK_MACRO(under, bindings = <&kp UNDERSCORE>;)
 ZMK_MACRO(bs_word_a, bindings = <&kp LA(BSPC)>;)
 ZMK_MACRO(bs_word_c, bindings = <&kp LC(BSPC)>;)
 
+ZMK_MACRO(smartmouse, bindings = <&smartmouse>;)
+
 ZMK_MACRO(del, bindings = <&kp DEL>;)
 
 ZMK_MACRO(vol_dn, bindings = <&kp C_VOL_DN>;)
