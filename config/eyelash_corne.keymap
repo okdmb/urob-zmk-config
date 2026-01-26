@@ -64,9 +64,9 @@
       display-name = "Num";
 
       bindings = <
-      &kp GRAVE  &kp EXCL  &kp N7    &kp N8  &kp N9 &kp PERCENT          MS_U      &kp CARET &kp N7 &kp N8 &kp N9 &kp PLUS &kp PIPE
-      &kp ESC    &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6     XXX        MS_L MS_LC MS_R  XXX  &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   &kp SLASH
-      &caps_word &kp TILDE &kp N1 &kp N2 &kp N3   &kp LBKT      ___    MS_D      &kp RBKT  &kp N1 &kp N2  &kp N3 &kp DOT  &kp ENTER
+      ___   &kp EXCL  &kp N7    &kp N8  &kp N9 &kp PERCENT          MS_U      &kp CARET &kp N7 &kp N8 &kp N9 &kp PLUS &kp PIPE
+      ___   &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6     XXX        MS_L MS_LC MS_R  XXX  &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   &kp SLASH
+      ___   &kp TILDE &kp N1 &kp N2 &kp N3   &kp LBKT      ___    MS_D      &kp RBKT  &kp N1 &kp N2  &kp N3 &kp DOT  &kp ENTER
                                      &kp TAB   &kp SPC    ___                            ___       ___      &kp DOT
       >;
 
@@ -81,9 +81,9 @@
       display-name = "Nav";
 
       bindings = <
-      &kp GRAVE XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
-      &kp ESC   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_LC WH_R   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp RET &kp DEL
-      XXX       _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        XXX   XXX      XXX      XXX      XXX       &kp INS
+      ___    XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME &kp PGDN &kp PGUP &kp END   &to GAM
+      ___    &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_LC WH_R   &kp LEFT &kp DOWN &kp UP   &kp RIGHT &kp RET &kp DEL
+      ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        XXX   XXX      XXX      XXX      XXX       &kp INS
                                      &mo FN     &kp SPACE   ___                      XXX   &kp BSPC ___
       >;
 
@@ -98,15 +98,14 @@
       display-name = "Fn";
 
       bindings = <
-      &kp K_MENU  PRINT_SCR  PS_BRK  &kp INS  &kp DEL  &kp K_CANCEL     ___       XXX       XXX     XXX     &kp F11  &kp F12  ___
-      XXX         &kp F1     &kp F2  &kp F3   &kp F4   &kp F5       ___ ___ ___   &kp F6    &kp F7  &kp F8  &kp F9   &kp F10  ___
-      &kp CLEAR   _UNDO      _CUT    _COPY    _PASTE   _REDO        ___ ___       XXX       XXX     XXX     XXX      XXX      ___
+      ___     PRINT_SCR  PS_BRK  &kp INS  &kp DEL  &kp K_CANCEL     ___       XXX       XXX     XXX     &kp F11  &kp F12  ___
+      ___     &kp F1     &kp F2  &kp F3   &kp F4   &kp F5       ___ ___ ___   &kp F6    &kp F7  &kp F8  &kp F9   &kp F10  ___
+      ___     _UNDO      _CUT    _COPY    _PASTE   _REDO        ___ ___       XXX       XXX     XXX     XXX      XXX      ___
                                      ___      ___      ___                        &mo NAV   ___     ___
       >;
 
       sensor-bindings = <&rgb_encoder>;
     };
-
 
     /*************************
      * MOUSE: Mouse layer
@@ -116,9 +115,9 @@
       display-name = "Mouse";
 
       bindings = <
-      &kp GRAVE XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME MS_U &kp END   ___   &to GAM
-      &kp ESC   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_LC WH_R   WH_L        MS_L        MS_D         MS_R       WH_R     ___
-      XXX       _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_D        XXX   WH_D       WH_U      XXX      XXX       &kp INS
+      ___   XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME MS_U &kp END   ___   &to GAM
+      ___   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_LC WH_R   WH_L        MS_L        MS_D         MS_R       WH_R     ___
+      ___   _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_D        XXX   WH_D       WH_U      XXX      XXX       &kp INS
                                      &mo FN     &kp SPACE   ___                      MS_LC   MS_RC MS_MC
       >;
 
