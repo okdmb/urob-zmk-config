@@ -6,3 +6,7 @@ firmware
 zephyr
 zmk
 draw/base.yaml
+.github/commands
+.github/workflows
+GEMINI.md
+changes.md
