@@ -178,8 +178,8 @@ ZMK_MACRO(dot_spc, bindings = <&kp DOT &kp SPACE &sk LSHFT>; wait-ms = <0>;
           tap-ms = <5>;)
 
 // Layer &key_repeat
-#define SWAP_KR &swap_kr SWAP 0
-ZMK_HOLD_TAP(swap_kr, bindings = <&mo>, <&key_repeat>; flavor = "balanced";
+#define WM_KR &wm_kr WM 0
+ZMK_HOLD_TAP(wm_kr, bindings = <&mo>, <&key_repeat>; flavor = "balanced";
              tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
 
 /* thumb shift | backspace */
