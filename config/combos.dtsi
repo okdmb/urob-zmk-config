@@ -35,6 +35,12 @@ ZMK_MACRO(trk_next, bindings = <&kp C_NEXT>;)
 ZMK_MACRO(trk_prev, bindings = <&kp C_PREV>;)
 ZMK_MACRO(play_pause, bindings = <&kp C_PP>;)
 
+// Flow launcher &to 0
+ZMK_MACRO(m_flow, bindings = <&to 0 &kp LC(SPACE)>;)
+
+// vim quit
+ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q &kp RET>;)
+
 // LEFT HAND
 // home row
 ZMK_COMBO(combo_capsword, &caps_word, LM4 LM3, DEF,     COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_R)
@@ -45,6 +51,7 @@ ZMK_COMBO(combo_under,     &under,    LM1 LM0, DEF NUM, COMBO_TERM_FAST, COMBO_I
 // ZMK_COMBO(combo_numword,   &num_word, LB4 LB3, DEF,  COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
 // top row
+ZMK_COMBO(quit,  &m_quit,      LT4 LT3,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_lt,        &kp LT,    LT4 LT3, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_paren_l,   &kp LPAR,  LT3 LT2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_smartmouse, &smartmouse,  LT2 LT1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
@@ -55,6 +62,13 @@ ZMK_COMBO(combo_brace_l,   &kp LBRC,  LB4 LB3, DEF NUM, COMBO_TERM_FAST, COMBO_I
 ZMK_COMBO(combo_lbkt,      &kp LBKT,  LB3 LB2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_rbkt,      &kp RBKT,  LB2 LB1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_brace_r,   &kp RBRC,  LB1 LB0, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+
+// vertical lh
+ZMK_COMBO(combo_lh_tab,       &kp TAB,     LT1 LM1, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(combo_lh_ent,       &kp ENTER,   LT2 LM2, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+
+ZMK_COMBO(combo_SCRL_UP,    &msc SCRL_UP,  LT0 LM0, ALL, COMBO_TERM_FAST, COMBO_IDLE_SLOW)
+ZMK_COMBO(combo_SCRL_DOWN,    &msc SCRL_DOWN,   LM0 LB0, ALL, COMBO_TERM_FAST, COMBO_IDLE_SLOW)
 
 
 // RIGHT HAND
@@ -77,6 +91,11 @@ ZMK_COMBO(trk_next,        &trk_next,   RM4 RT3, DEF, COMBO_TERM_FAST, COMBO_IDL
 ZMK_COMBO(trk_prev,        &trk_prev,   RM0 RT1, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(play_pause,      &play_pause, RT0 RT1, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
+// vertical rh
+ZMK_COMBO(combo_rh_tab,       &kp TAB,     RT1 RM1, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(combo_rh_ent,       &kp ENTER,   RT2 RM2, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+// ZMK_COMBO(combo_ent,       &kp ENTER,   RB2 RB3, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+// ZMK_COMBO(combo_ent,       &kp ENTER,   RB2 RB3, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
 /*
 // GAME mode combos
