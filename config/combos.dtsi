@@ -52,7 +52,7 @@ ZMK_COMBO(combo_under,     &under,    LM1 LM0, DEF NUM, COMBO_TERM_FAST, COMBO_I
 
 // top row
 ZMK_COMBO(quit,  &m_quit,      LT4 LT3,     DEF NAV NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
-ZMK_COMBO(combo_lt,        &kp LT,    LT4 LT3, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+/* ZMK_COMBO(combo_lt,        &kp LT,    LT4 LT3, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST) */
 ZMK_COMBO(combo_paren_l,   &kp LPAR,  LT3 LT2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_smartmouse, &smartmouse,  LT2 LT1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 ZMK_COMBO(combo_gt,        &kp GT,    LT1 LT0, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST)
