@@ -4,10 +4,6 @@
 #include "base.keymap"
 
 /*
-  layout:  the block in the middle is
-    - the encoder push button (lower left)
-    - the mini joystick & in the center, it's push button
-
   bindings = <
     XXX XXX XXX XXX XXX XXX     ___      XXX XXX XXX XXX XXX XXX
     XXX XXX XXX XXX XXX XXX ___ ___ ___  XXX XXX XXX XXX XXX XXX
@@ -44,7 +40,7 @@
      *************************/
 
     default_layer {
-      display-name = "BASE";
+      display-name = "DEF";
 
       bindings = <
       GRV_HYP &mt LA(F4) Q &kp W &mt END E &mt LS(F10) R  &kp T       _UP       &kp Y   &mt PG_DN U  &mt PG_UP I    &kp O     &kp P  BSL_HYP
