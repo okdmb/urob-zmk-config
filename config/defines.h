@@ -7,8 +7,8 @@
 /* keycode aliases */
 
 // home row mods
-#define _HOME_ROW_MODS_LEFT_   &hml LMETA A  &hml LALT S   &hml LSHFT D  &hml  LCTRL F
-#define _HOME_ROW_MODS_RIGHT_  &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI
+#define _HOME_ROW_MODS_LEFT_   &hml LMETA A  &hml LALT R   &hml LSHFT S  &hml  LCTRL T
+#define _HOME_ROW_MODS_RIGHT_  &hmr LCTRL N  &hmr RSHFT E  &hmr LALT I   &hmr LMETA O
 
 // composite mod keys
 #define HYPER LC(LS(LG(LALT)))
