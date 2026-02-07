@@ -60,10 +60,10 @@
       display-name = "NUM";
 
       bindings = <
-      ___   &kp EXCL  &kp N7    &kp N8  &kp N9 &kp PERCENT          MS_U      &kp CARET &kp N7 &kp N8 &kp N9 &kp PLUS &kp PIPE
-      ___   &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6     XXX        MS_L MS_LC MS_R  XXX  &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
-      ___   &kp TILDE &kp N1 &kp N2 &kp N3   &kp LBKT      ___    MS_D      &kp RBKT  &kp N1 &kp N2  &kp N3 &kp SLASH  &kp ENTER
-                                     &kp TAB   &kp SPC    ___                            NAV_BSPC    &kp DOT    NAV_DEL
+      ___   ___   ___   ___   ___   ___          MS_U       ___   &kp N7 &kp N8 &kp N9 &kp PLUS  &mt LC(LS(ESC)) MINUS
+      ___   &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6      ___         MS_L MS_LC MS_R   ___    &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
+      ___   ___   ___   ___   ___   ___   ___    MS_D       ___   &kp N1 &kp N2  &kp N3 &kp SLASH   &mt LC(LA(DEL)) EQUAL
+                                    ___    &kp SPC  &kp TAB                            NAV_BSPC    &kp DOT    NAV_DEL
       >;
 
       sensor-bindings = <&inc_dec_kp PG_DN PG_UP>;
