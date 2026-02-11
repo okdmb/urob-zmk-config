@@ -46,7 +46,7 @@
       GRV_HYP &mt LA(F4) Q &kp W &mt END F &mt LS(F10) P  &kp B       _UP       &kp J   &mt PG_DN L  &mt PG_UP U    &kp Y     &kp SEMI  BSL_HYP
       ESC_MEH &hml LMETA A  &hml LALT R   &hml LSHFT S  &hml  LCTRL T  &kp G   _L_ _RT _R_   &mt HOME M   &hmr LCTRL N  &hmr RSHFT E  &hmr LALT I   &hmr LMETA O     SLS_MEH
       &lt TOOLS LA(TAB) &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V   &mt N0 D              _PP _DN        &kp K         &mt PG_DN H        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
-                         FN_AT NAV_SPC WM_TAB                    NAV_BSPC MAGIC_SHIFT SMART_NUM
+                         FN_AT NAV_SPC WM_RET                    NAV_BSPC MAGIC_SHIFT SMART_NUM
        >;
 /* FN_ESC NUM_SPC CTL_TAB BS_SFT */
       sensor-bindings = <&scroll_encoder>;
