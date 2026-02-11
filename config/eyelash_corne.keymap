@@ -79,8 +79,8 @@
       bindings = <
       ___    XXX        XXX       XXX        XXX         XXX          WH_U       &kp PG_UP   NAV_BSPC NAV_UP NAV_DEL XXX   &to GAM
       ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   &kp BSPC     WH_L MS_LC WH_R  &kp PG_DN  NAV_LEFT NAV_DOWN  NAV_RIGHT &kp RET XXX
-      ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_D        &kp INS   &kp TAB      XXX      XXX      XXX       XXX
-                                     &mo FN     &kp SPACE   ___                     &kp BSPC K_CANCEL ___
+      ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        &kp INS   &kp TAB      XXX      XXX      XXX       XXX
+                                     &mo FN     &kp SPACE   ___                     &kp BSPC ___ ___
       >;
 
       sensor-bindings = <&inc_dec_kp PG_DN PG_UP>;
