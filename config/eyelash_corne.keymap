@@ -43,10 +43,10 @@
       display-name = "DEF";
 
       bindings = <
-      GRV_HYP &mt LA(F4) Q &mt LC(W) W &mt END F &mt LS(F10) P  &kp B       _UP       &kp J   &mt PG_DN L  &mt PG_UP U    &kp Y     &kp SEMI  BSL_HYP
-      ESC_MEH &hml LMETA A  &hml LALT R   &hml LSHFT S  &hml  LCTRL T  &kp G   _L_ _RT _R_   &mt HOME M   &hmr LCTRL N  &hmr RSHFT E  &hmr LALT I   &hmr LMETA O     SLS_MEH
-      &lt TOOLS LA(TAB) &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V   &mt N0 D              _PP _DN        &kp K         &mt PG_DN H        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
-                         FN_AT NAV_SPC WM_RET                    NAV_BSPC MAGIC_SHIFT SMART_NUM
+      GRV_HYP &mt LA(F4) Q &mt LC(W) W &mt END E &mt LS(F10) R  &kp T               _UP       &kp Y   &mt PG_DN U  &mt PG_UP I    &kp O     &kp P     BSL_HYP
+      ESC_MEH &hml LMETA A &hml LALT S &hml LSHFT D &hml LCTRL F &kp G          _L_ _RT _R_   &mt HOME H   &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI  SLS_MEH
+      &lt TOOLS LA(TAB) &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V  &mt N0 B  _PP _DN       &kp N         &mt PG_DN M        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
+                                                          FN_AT NAV_SPC WM_RET                NAV_BSPC MAGIC_SHIFT SMART_NUM
        >;
 /* FN_ESC NUM_SPC CTL_TAB BS_SFT */
       sensor-bindings = <&scroll_encoder>;
@@ -77,7 +77,7 @@
       display-name = "NAV";
 
       bindings = <
-      ___    XXX        XXX       XXX        XXX         XXX          WH_U       &kp PG_UP   NAV_BSPC NAV_UP NAV_DEL XXX   &to GAM
+      ___    XXX        XXX       XXX        XXX         XXX          WH_U       &kp PG_UP   NAV_BSPC NAV_UP NAV_DEL  &to GAM  &bootloader
       ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   &kp BSPC     WH_L MS_LC WH_R  &kp PG_DN  NAV_LEFT NAV_DOWN  NAV_RIGHT &kp RET XXX
       ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        &kp INS   &kp TAB      XXX      XXX      XXX       XXX
                                      &mo FN     &kp SPACE   ___                     &kp BSPC ___ ___
