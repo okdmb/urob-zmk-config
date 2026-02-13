@@ -43,7 +43,7 @@
       display-name = "DEF";
 
       bindings = <
-      GRV_HYP &mt LA(F4) Q &kp W &mt END F &mt LS(F10) P  &kp B       _UP       &kp J   &mt PG_DN L  &mt PG_UP U    &kp Y     &kp SEMI  BSL_HYP
+      GRV_HYP &mt LA(F4) Q &mt LC(W) W &mt END F &mt LS(F10) P  &kp B       _UP       &kp J   &mt PG_DN L  &mt PG_UP U    &kp Y     &kp SEMI  BSL_HYP
       ESC_MEH &hml LMETA A  &hml LALT R   &hml LSHFT S  &hml  LCTRL T  &kp G   _L_ _RT _R_   &mt HOME M   &hmr LCTRL N  &hmr RSHFT E  &hmr LALT I   &hmr LMETA O     SLS_MEH
       &lt TOOLS LA(TAB) &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V   &mt N0 D              _PP _DN        &kp K         &mt PG_DN H        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
                          FN_AT NAV_SPC WM_RET                    NAV_BSPC MAGIC_SHIFT SMART_NUM
@@ -63,7 +63,7 @@
       ___   ___   ___   ___   ___   ___          MS_U       ___   &kp N7 &kp N8 &kp N9 &kp PLUS  &mt LC(LS(ESC)) MINUS
       ___   &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6      ___         MS_L MS_LC MS_R   ___    &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
       ___   ___   ___   ___   ___   ___   ___    MS_D       ___   &kp N1 &kp N2  &kp N3 &kp SLASH   &mt LC(LA(DEL)) EQUAL
-                                    ___    &kp SPC  &kp TAB                            NAV_BSPC    &kp DOT    NAV_DEL
+                              ___   ___   ___                            NAV_BSPC    &kp DOT    NAV_DEL
       >;
 
       sensor-bindings = <&inc_dec_kp PG_DN PG_UP>;
@@ -114,7 +114,7 @@
       ___   XXX        XXX       XXX        XXX         XXX          WH_U        XXX   &kp HOME MS_U &kp END   ___   &to GAM
       ___   &kp LCTRL  &kp LALT  &kp LMETA  &kp LSHFT   XXX     WH_L MS_LC WH_R   WH_L        MS_L        MS_D         MS_R       WH_R     ___
       ___   _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_D        XXX   WH_D       WH_U      XXX      XXX       &kp INS
-                                     &mo FN     &kp SPACE   ___                      MS_LC   MS_RC MS_MC
+                                     &mo FN     NAV_SPC   WM_RET                      MS_RC   MS_LC MS_MC
       >;
 
       sensor-bindings = <&inc_dec_kp PG_DN PG_UP>;
