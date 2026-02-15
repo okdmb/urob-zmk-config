@@ -60,9 +60,9 @@
       display-name = "NUM";
 
       bindings = <
-      ___   ___   ___   ___   ___   ___          MS_U       ___   &kp N7 &kp N8 &kp N9 &kp PLUS  &mt LC(LS(ESC)) MINUS
-      ___   &hml LGUI N0    &hml LALT N4    &hml LSHFT N5    &hml LCTRL N6      ___         MS_L MS_LC MS_R   ___    &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
-      ___   ___   ___   ___   ___   ___   ___    MS_D       ___   &kp N1 &kp N2  &kp N3 &kp SLASH   &mt LC(LA(DEL)) EQUAL
+      ___  ___    &kp N7 &kp N8 &kp N9   ___          MS_U       ___   &kp N7 &kp N8 &kp N9 &kp PLUS  &mt LC(LS(ESC)) MINUS
+      ___  &hml LGUI N0 &hml LALT N4 &hml LSHFT N5    &hml LCTRL N6      ___         MS_L MS_LC MS_R   ___    &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
+      ___  ___  &kp N1 &kp N2  &kp N3 ___       ___    MS_D       ___   &kp N1 &kp N2  &kp N3 &kp SLASH   &mt LC(LA(DEL)) EQUAL
                               ___   ___   ___                            NAV_BSPC    &kp DOT    NAV_DEL
       >;
 
@@ -79,7 +79,7 @@
       bindings = <
       ___    XXX        XXX       XXX        XXX         XXX          WH_U       &kp PG_UP   NAV_BSPC NAV_UP NAV_DEL  &to GAM  &bootloader
       ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   &kp BSPC     WH_L MS_LC WH_R  &kp PG_DN  NAV_LEFT NAV_DOWN  NAV_RIGHT &kp RET XXX
-      ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        &kp INS   &kp TAB      XXX      XXX      XXX       XXX
+      ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        &kp INS   &kp TAB      &kp LS(TAB)      XXX      XXX       XXX
                                      &mo FN     &kp SPACE   ___                     &kp BSPC ___ ___
       >;
 
