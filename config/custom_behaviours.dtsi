@@ -186,6 +186,10 @@ ZMK_HOLD_TAP(mo_kr, bindings = <&mo>, <&key_repeat>; flavor = "balanced";
 ZMK_HOLD_TAP(wm_kr, bindings = <&mo>, <&key_repeat>; flavor = "balanced";
              tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
 
+// Layer &leader
+ZMK_HOLD_TAP(mo_leader, bindings = <&mo>, <&leader>; flavor = "balanced";
+             tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
+
 /* // Layer & ALT TAB */
 /* #define TOOLS_AT &tools_at TOOLS 0 */
 /* ZMK_HOLD_TAP(tools_at, bindings = <&mo>, <&kp LA(TAB)>; flavor = "balanced"; */
