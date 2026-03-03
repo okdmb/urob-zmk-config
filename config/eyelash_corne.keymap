@@ -45,7 +45,7 @@
       bindings = <
       GRV_HYP &mt LA(F4) Q &mt LC(W) W &mt END E &mt LS(F10) R  &kp T               MS_U       &mt PG_UP Y   &kp U  &kp I    &kp O     &kp P     BSL_HYP
       ESC_MEH &hml LMETA A &hml LALT S &hml LSHFT D &hml LCTRL F &kp G          MS_L _RT MS_R   &mt PG_DN H   &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI  SLS_MEH
-      &lt TOOLS LA(TAB) &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V  &mt N0 B  _PP MS_D       &kp N         &mt PG_DN M        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
+      &lt UTIL LA(TAB) &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V  &mt N0 B  _PP MS_D       &kp N         &mt PG_DN M        &mt PG_UP COMMA    &kp DOT  &kp SLASH RET_SFT
                                                         SMART_NUM NAV_SPC WM_LDR                NAV_BSPC MAGIC_SHIFT FN_AT
        >;
 /* FN_ESC NUM_SPC CTL_TAB BS_SFT */
@@ -121,11 +121,11 @@
     };
 
     /*************************
-     * TOOLS: Global Tools
+     * UTIL: Global Util
      *************************/
 
-    tools_layer {
-      display-name = "TOOLS";
+    util_layer {
+      display-name = "UTIL";
 
       bindings = <
       ___  &kp LS(LG(LC(LA(Q))))  &kp LA(F4)  &kp LG(LC(LA(E)))   &kp LC(F24)   &mt N3 LS(LA(LC(LG(T))))     ___     ___     ___       ___      ___      &kp LG(LC(LA(P)))    &kp RC(RS(ESC))
