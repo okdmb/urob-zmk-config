@@ -21,6 +21,8 @@
 ZMK_MACRO(minus, bindings = <&kp MINUS>;)
 ZMK_MACRO(equal,  bindings = <&kp EQUAL>;)
 ZMK_MACRO(under, bindings = <&kp UNDERSCORE>;)
+ZMK_MACRO(select_all, bindings = <&kp LC(A)>;)
+ZMK_MACRO(find, bindings = <&kp LC(F)>;)
 
 ZMK_MACRO(bs_word_a, bindings = <&kp LA(BSPC)>;)
 ZMK_MACRO(bs_word_c, bindings = <&kp LC(BSPC)>;)
