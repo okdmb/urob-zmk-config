@@ -77,9 +77,9 @@
       display-name = "NAV";
 
       bindings = <
-      ___    XXX        XXX       XXX        XXX         XXX          WH_U       &kp PG_UP   NAV_BSPC NAV_UP NAV_DEL  &to GAM  &bootloader
-      ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   &kp BSPC     WH_L MS_LC WH_R  &kp PG_DN  NAV_LEFT NAV_DOWN  NAV_RIGHT &kp RET XXX
-      ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  WH_U        &kp INS   &kp TAB      &kp LS(TAB)      XXX      XXX       XXX
+      &to GRAL    XXX        XXX       XXX        XXX         XXX          NAV_UP       &kp PG_UP   NAV_BSPC NAV_UP NAV_DEL  &to GAM  &bootloader
+      ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   &kp BSPC     NAV_LEFT &kp RET NAV_RIGHT  &kp PG_DN  NAV_LEFT NAV_DOWN  NAV_RIGHT &kp RET XXX
+      ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  NAV_DOWN        &kp INS   &kp TAB      &kp LS(TAB)      XXX      XXX       XXX
                                      &mo FN     &kp SPACE   ___                     &kp BSPC ___ ___
       >;
 
@@ -190,6 +190,25 @@
       sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
     };
 
+
+    /*************************
+     * Gralmak: Gralmak layer
+     *************************/
+
+    gralmak_layer {
+      display-name = "GRAL";
+
+      // Gralmak keyboard layout - a Graphite-Gallium variant https://github.com/DreymaR/Gralmak
+
+      bindings = <
+      ___ &kp B  &kp L   &kp D  &kp W     &kp Q    ___               &kp J      &kp F     &kp O      &kp U    &kp SEMI  ___
+      ___ &kp N  &kp R   &kp T  &kp S     &kp G    ___  &to DEF ___  &kp Y      &kp H     &kp A      &kp E    &kp I     ___
+      ___ &kp Z  &kp X   &kp M  &kp C     &kp V    ___ ___           &kp K      &kp P     &kp COMMA  &kp DOT  &kp SLASH ___
+                              WM_AT NAV_SPC SMART_NUM                NAV_BSPC MAGIC_SHIFT FN_LDR
+      >;
+
+      sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+    };
 
     /*************************
      * WM: Windows Manager

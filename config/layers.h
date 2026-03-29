@@ -9,4 +9,5 @@
 #define SWAP 6
 #define WM 7
 #define GAM 8
-#define SYS 9
+#define GRAL 9
+#define SYS 10
