@@ -198,15 +198,19 @@ ZMK_BEHAVIOR(th, hold_tap,
     quick-tap-ms = <QUICK_TAP_MS>; // tap-then-tap-and-hold for space / backspace
 )
 
-// NAV_KEY
 ZMK_BEHAVIOR(mo_sk, hold_tap,
     flavor = "balanced";
     tapping-term-ms = <TAPPING_TERM_SHORT>;
     bindings = <&mo>, <&sk>;
-    quick-tap-ms = <QUICK_TAP_SHORT>; // tap-then-tap-and-hold for space / backspace
+    quick-tap-ms = <QUICK_TAP_SHORT>;
 )
 
-
+ZMK_BEHAVIOR(mo_sl, hold_tap,
+    flavor = "balanced";
+    tapping-term-ms = <TAPPING_TERM_SHORT>;
+    bindings = <&mo>, <&sl>;
+    quick-tap-ms = <QUICK_TAP_SHORT>;
+)
 //
 // Tap Dance keys :: GAMING
 //

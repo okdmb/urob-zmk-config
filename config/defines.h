@@ -28,6 +28,8 @@
 #define FN_ESC   &lt FN ESCAPE
 #define FN_AT    &lt FN LA(TAB)
 #define FN_LDR   &mo_leader FN 0
+#define FN_SWAP  &mo_sl FN SWAP 0
+#define SWAP_FN  &mo_sl SWAP FN 0
 #define NUM_SPC  &lt NUM SPACE
 #define WM_TAB   &lt WM TAB
 #define WM_RET   &lt WM RET
