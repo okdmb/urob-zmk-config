@@ -30,7 +30,9 @@
 #define NUM_SPC  &lt NUM SPACE
 #define WM_TAB   &lt WM TAB
 #define WM_RET   &lt WM RET
+#define WM_AT    &lt WM LA(TAB)
 #define WM_LDR   &mo_leader WM 0
+#define UTIL_LDR &mo_leader UTIL 0
 #define CTL_TAB  &mt LCTRL TAB
 
 // #define NAV_KEY &mo NAV
