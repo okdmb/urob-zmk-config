@@ -43,12 +43,12 @@
       display-name = "DEF";
 
       bindings = <
-      GRV_HYP &mt LA(F4) Q &mt LC(W) W &mt END E &mt LS(F10) R  &kp T               MS_U       &mt PG_UP Y   &kp U  &kp I    &kp O     &kp P     BSL_HYP
-      ESC_MEH &hml LMETA A &hml LALT S &hml LSHFT D &hml LCTRL F &kp G          MS_L _RT MS_R   &mt PG_DN H   &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI  SLS_MEH
-      UTIL_LDR &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V  &mt N0 B  _PP MS_D       &kp N         &kp M        &kp COMMA    &kp DOT  &kp SLASH RET_SFT
+      GRV_HYP &mt LA(F4) Q &mt LC(W) W &mt END E &mt LS(F10) R  &kp T               MS_U       &mt PG_UP Y   &kp U  &kp I    &kp O     &kp P     &mt LC(LS(ESC)) MINUS
+      ESC_MEH &hml LMETA A &hml LALT S &hml LSHFT D &hml LCTRL F &kp G          MS_L _RT MS_R   &mt PG_DN H   &hmr LCTRL J  &hmr RSHFT K  &hmr LALT L   &hmr LMETA SEMI &kp SQT
+      UTIL_LDR &kp Z  &mt LC(X) X  &mt LC(C) C  &mt LC(V) V  &mt N0 B  _PP MS_D       &kp N         &kp M        &kp COMMA    &kp DOT  &kp SLASH   &mt LC(LA(DEL)) EQUAL
                                                        WM_AT NAV_SPC SMART_NUM                NAV_BSPC MAGIC_SHIFT SWAP_FN
        >;
-/* FN_ESC NUM_SPC CTL_TAB BS_SFT */
+
       sensor-bindings = <&scroll_encoder>;
     };
 
@@ -60,9 +60,9 @@
       display-name = "NUM";
 
       bindings = <
-      ___  ___    &kp N7 &kp N8 &kp N9   ___          MS_U       &kp EQUAL   &kp N7 &kp N8 &kp N9 &kp UNDER  &mt LC(LS(ESC)) MINUS
-      ___  &hml LGUI N0 &hml LALT N4 &hml LSHFT N5    &hml LCTRL N6      ___         MS_L MS_LC MS_R   &kp MINUS    &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
-      ___  ___  &kp N1 &kp N2  &kp N3 ___       ___    MS_D       &kp STAR   &kp N1 &kp N2  &kp N3 &kp SLASH   &mt LC(LA(DEL)) EQUAL
+      ___  ___    &kp F7 &kp F8 &kp F9   &kp F10          MS_U       &kp EQUAL   &kp N7 &kp N8 &kp N9 &kp UNDER  &mt LC(LS(ESC)) MINUS
+      ___  &hml LGUI K_CANCEL &hml LALT F4 &hml LSHFT F5    &hml LCTRL N6      &kp F11         MS_L MS_LC MS_R   &kp MINUS    &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
+      ___  ___  &kp F1 &kp F2  &kp F3 &kp F12       ___    MS_D       &kp STAR   &kp N1 &kp N2  &kp N3 &kp SLASH   &mt LC(LA(DEL)) EQUAL
                               ___   ___   ___                            NAV_BSPC    &kp DOT    NAV_DEL
       >;
 
@@ -162,8 +162,8 @@
       display-name = "WM";
 
       bindings = <
-      &bootloader    ___    &kp LA(F15)          ___              &kp LC(LA(LS(F20)))  &kp F21                  &kp LA(F15)  ___   &kp LG(LEFT)  &kp LG(DOWN)      &kp LG(UP) &kp LG(RIGHT)  &kp RC(RS(ESC))
-      &kp ESC      &hml LWIN LA(F13)  &hml LALT LA(F14)    &hml LSHFT LC(F13)  &hml LCTRL LC(F22)   &hml LWIN LG(TAB)   ___  ___  ___ &kp LA(F14)  &kp F13  &hmr RCTRL F14   &hmr RSHFT F15       &hmr RALT F22    &to 0
+      &bootloader   CLR_ALL &kp LA(F15)          ___              &kp LC(LA(LS(F20)))  &kp F21                  &kp LA(F15)  ___   &kp LG(LEFT)  &kp LG(DOWN)      &kp LG(UP) &kp LG(RIGHT)  &kp RC(RS(ESC))
+      &kp ESC   &hml LWIN LA(F13)  &hml LALT LA(F14)    &hml LSHFT LC(F13)  &hml LCTRL LC(F22)   &hml LWIN LG(TAB)   ___  ___  ___ &kp LA(F14)  &kp F13  &hmr RCTRL F14   &hmr RSHFT F15       &hmr RALT F22    &to 0
       CLR_ALL   &bt BT_NXT         &kp LC(LS(LA(F17)))  ___              &kp LC(LS(V))        ___       ___       &kp LA(F13)  ___   &kp RS(RA(F17))  &kp RS(RA(F18))      &kp F19          &kp F20          &kp RC(RA(DEL))
                                     &kp F21   &kp F21    &key_repeat            &kp LA(F22)  &to 0    &lt 6 RA(F4)
       >;
@@ -249,7 +249,7 @@
     conditional_layers {
       compatible = "zmk,conditional-layers";
       tri_layer {
-        if-layers = <FN NUM>;
+        if-layers = <WM SWAP>;
         then-layer = <SYS>;
       };
     };
