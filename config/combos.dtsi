@@ -45,10 +45,10 @@ ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q &kp RET>;)
 
 // LEFT HAND
 // home row
-ZMK_COMBO(combo_capsword, &caps_word, LM4 LM3, DEF,     COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_R)
+/* ZMK_COMBO(combo_capsword, &caps_word, LM4 LM3, DEF,     COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_R) */
 ZMK_COMBO(combo_select_all,     &select_all,    LM4 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
 ZMK_COMBO(combo_minus,     &minus,    LM3 LM2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
-ZMK_COMBO(combo_find,     &find,    LM3 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
+ZMK_COMBO(combo_find,      &find,    LM3 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
 ZMK_COMBO(combo_equal,     &equal,    LM2 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_R)
 ZMK_COMBO(combo_under,     &under,    LM1 LM0, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_R)
 
@@ -77,10 +77,11 @@ ZMK_COMBO(combo_SCRL_DOWN,    &msc SCRL_DOWN,   LM0 LB0, ALL, COMBO_TERM_FAST, C
 
 // RIGHT HAND
 // home row
+// TODO: BSPC and del RT
 ZMK_COMBO(ldr,             &leader,     RM0 RM1, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST, LSHIFT, KEYS_L)
-ZMK_COMBO(bspc_word_a,     &bs_word_a,  RM1 RM2, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_L)
-ZMK_COMBO(bspc_word_c,     &bs_word_c,  RM2 RM3, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_L)
-ZMK_COMBO(del,             &del,        RM3 RM4, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_L)
+/* ZMK_COMBO(bspc_word_a,     &bs_word_a,  RM1 RM2, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_L) */
+/* ZMK_COMBO(bspc_word_c,     &bs_word_c,  RM2 RM3, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_L) */
+/* ZMK_COMBO(del,             &del,        RM3 RM4, DEF, COMBO_TERM_FAST, COMBO_IDLE_FAST, LC(LALT), KEYS_L) */
 
 // lower row
 ZMK_COMBO(combo_ent,       &kp ENTER,   RB2 RB3, ALL, COMBO_TERM_FAST, COMBO_IDLE_FAST)
