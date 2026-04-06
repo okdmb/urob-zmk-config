@@ -63,7 +63,7 @@
       ___  ___    &kp F7 &kp F8 &kp F9   &kp F10          MS_U       &kp EQUAL   &kp N7 &kp N8 &kp N9 &kp UNDER  &mt LC(LS(ESC)) MINUS
       ___  &hml LGUI K_CANCEL &hml LALT F4 &hml LSHFT F5    &hml LCTRL N6      &kp F11         MS_L MS_LC MS_R   &kp MINUS    &hmr RCTRL N4  &hmr RSHFT N5 &hmr LALT N6 &hmr RGUI N0   ___
       ___  ___  &kp F1 &kp F2  &kp F3 &kp F12       ___    MS_D       &kp STAR   &kp N1 &kp N2  &kp N3 &kp SLASH   &mt LC(LA(DEL)) EQUAL
-                              ___   ___   K_CANCEL                            NAV_BSPC    &kp DOT    NAV_DEL
+                              ___   ___   ___                             NAV_BSPC    &kp DOT    NAV_DEL
       >;
 
       sensor-bindings = <&inc_dec_kp PG_DN PG_UP>;
@@ -78,7 +78,7 @@
 
       bindings = <
       &to GRAL    XXX        XXX       XXX        XXX         XXX          &kp UP       &kp PG_UP   NAV_BSPC NAV_UP NAV_DEL  &to GAM  &bootloader
-      ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)   ___     &kp LEFT &kp RET &kp RIGHT  &kp PG_DN  NAV_LEFT NAV_DOWN  NAV_RIGHT &kp RET XXX
+      ___    &hml LGUI LA(LEFT)  &hml LALT LA(RIGHT)  &hml LSHFT LC(LS(TAB))  &hml LCTRL LC(TAB)     ___  &kp LEFT &kp RET &kp RIGHT  &kp PG_DN  NAV_LEFT NAV_DOWN  NAV_RIGHT &kp RET XXX
       ___    _UNDO      _CUT      _COPY      _PASTE      _REDO   ___  &kp DOWN        &kp INS   &kp TAB      &kp LS(TAB)      XXX      XXX       XXX
                                      &mo FN     &kp SPACE   ___                     &kp BSPC ___ ___
       >;
