@@ -35,6 +35,7 @@
 #define WM_RET   &lt WM RET
 #define WM_AT    &lt WM LA(TAB)
 #define WM_LDR   &mo_leader WM 0
+#define UTIL_AT  &lt UTIL LA(TAB)
 #define UTIL_LDR &mo_leader UTIL 0
 #define CTL_TAB  &mt LCTRL TAB
 
