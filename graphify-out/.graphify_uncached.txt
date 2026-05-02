@@ -1,0 +1,7 @@
+/data/data/com.termux/files/home/.config/zmk/urob-zmk-config/config/defines.h
+/data/data/com.termux/files/home/.config/zmk/urob-zmk-config/config/layers.h
+/data/data/com.termux/files/home/.config/zmk/urob-zmk-config/config/eyelash_matrix.h
+/data/data/com.termux/files/home/.config/zmk/urob-zmk-config/build.yaml
+/data/data/com.termux/files/home/.config/zmk/urob-zmk-config/readme.md
+/data/data/com.termux/files/home/.config/zmk/urob-zmk-config/changes.md
+/data/data/com.termux/files/home/.config/zmk/urob-zmk-config/config/west.yml

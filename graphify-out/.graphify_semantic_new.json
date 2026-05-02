@@ -1,0 +1,303 @@
+{
+  "nodes": [
+    {
+      "id": "layers_def",
+      "label": "Layer DEF",
+      "file_type": "code",
+      "source_file": "config/layers.h",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "layers_num",
+      "label": "Layer NUM",
+      "file_type": "code",
+      "source_file": "config/layers.h",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "layers_nav",
+      "label": "Layer NAV",
+      "file_type": "code",
+      "source_file": "config/layers.h",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "layers_mouse",
+      "label": "Layer MOUSE",
+      "file_type": "code",
+      "source_file": "config/layers.h",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "defines_hyper",
+      "label": "HYPER Modifier",
+      "file_type": "code",
+      "source_file": "config/defines.h",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "defines_hml",
+      "label": "Home Row Mods Left",
+      "file_type": "code",
+      "source_file": "config/defines.h",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "eyelash_matrix_layout",
+      "label": "42 Key Matrix Layout",
+      "file_type": "code",
+      "source_file": "config/eyelash_matrix.h",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "build_eyelash_corne",
+      "label": "eyelash_corne build targets",
+      "file_type": "code",
+      "source_file": "build.yaml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "west_zmk_auto_layer",
+      "label": "zmk-auto-layer module",
+      "file_type": "code",
+      "source_file": "config/west.yml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "west_zmk_tri_state",
+      "label": "zmk-tri-state module",
+      "file_type": "code",
+      "source_file": "config/west.yml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "west_zmk_leader_key",
+      "label": "zmk-leader-key module",
+      "file_type": "code",
+      "source_file": "config/west.yml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "west_eyelash_corne",
+      "label": "eyelash_corne module",
+      "file_type": "code",
+      "source_file": "config/west.yml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_timeless_homerow_mods",
+      "label": "Timeless Homerow Mods",
+      "file_type": "document",
+      "source_file": "readme.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Timer-less HRM setup with balanced flavor and require-prior-idle-ms to prevent misfires and typing delays."
+    },
+    {
+      "id": "readme_numword",
+      "label": "Numword",
+      "file_type": "document",
+      "source_file": "readme.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_smart_mouse",
+      "label": "Smart-Mouse",
+      "file_type": "document",
+      "source_file": "readme.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_swapper",
+      "label": "Swapper",
+      "file_type": "document",
+      "source_file": "readme.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_leader_key",
+      "label": "Leader Key Usage",
+      "file_type": "document",
+      "source_file": "readme.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_local_build_env",
+      "label": "Local Build Environment",
+      "file_type": "document",
+      "source_file": "readme.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Uses nix, direnv and just to isolate Zephyr-SDK and west workspace."
+    }
+  ],
+  "edges": [
+    {
+      "source": "readme_numword",
+      "target": "west_zmk_auto_layer",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_swapper",
+      "target": "west_zmk_tri_state",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_leader_key",
+      "target": "west_zmk_leader_key",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_numword",
+      "target": "layers_num",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_smart_mouse",
+      "target": "layers_mouse",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "west_eyelash_corne",
+      "target": "build_eyelash_corne",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "config/west.yml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "eyelash_matrix_layout",
+      "target": "west_eyelash_corne",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "config/eyelash_matrix.h",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_timeless_homerow_mods",
+      "target": "defines_hml",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "readme.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "zmk_modules_hyperedge",
+      "label": "ZMK Custom Modules",
+      "nodes": [
+        "west_zmk_auto_layer",
+        "west_zmk_tri_state",
+        "west_zmk_leader_key"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "config/west.yml"
+    }
+  ],
+  "input_tokens": 3564,
+  "output_tokens": 824
+}
