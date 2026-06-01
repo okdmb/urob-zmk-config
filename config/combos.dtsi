@@ -49,7 +49,7 @@ ZMK_MACRO(m_quit, bindings = <&kp COLON &kp Q &kp RET>;)
 ZMK_COMBO(combo_select_all,     &select_all,    LM4 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
 ZMK_COMBO(combo_minus,     &minus,    LM3 LM2, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
 ZMK_COMBO(combo_find,      &find,    LM3 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LG(LALT), KEYS_R)
-ZMK_COMBO(combo_ret,       &kp RET,    LM2 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_R)
+ZMK_COMBO(combo_ret,       &kp ENTER,    LM2 LM1, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_R)
 ZMK_COMBO(combo_under,     &under,    LM1 LM0, DEF NUM, COMBO_TERM_FAST, COMBO_IDLE_FAST, LS(LGUI), KEYS_R)
 
 // ZMK_COMBO(combo_numword,   &num_word, LB4 LB3, DEF,  COMBO_TERM_FAST, COMBO_IDLE_FAST)
