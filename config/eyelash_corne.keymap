@@ -129,7 +129,7 @@
       display-name = "UTIL";
 
       bindings = <
-      &kp CAPS  &kp LS(LG(LC(LA(Q))))  &kp LA(F4)  &kp LG(LC(LA(E)))   &kp LC(F24)   &mt N3 LS(LA(LC(LG(T))))     ___     ___     ___       ___      ___      &kp LG(LC(LA(P)))    &kp RC(RS(ESC))
+      ___  &kp LS(LG(LC(LA(Q))))  &kp LA(F4)  &kp LG(LC(LA(E)))   &kp LC(F24)   &mt N3 LS(LA(LC(LG(T))))     ___     ___     ___       ___      ___      &kp LG(LC(LA(P)))    &kp RC(RS(ESC))
       ___  &kp LG(LC(LA(T)))      &kp F24     &kp LS(F24)   &kp LG(LC(LA(F)))        &kp LG(LC(LA(G)))      ___    ___           ___  &kp LG(LC(LA(H)))  &kp LG(LEFT)  &kp LG(DOWN)       &kp LG(UP)  &kp LG(RIGHT)  ___
       ___  &kp LG(X)       ___    &kp LG(LC(LA(C)))         &kp LS(LC(V))            &mt N3 LS(LA(LC(LG(B))))    ___      ___  ___             ___              ___             ___      ___    &kp RC(RA(DEL))
                       &mt LC(LA(LS(M))) C_PREV  &mt C_MUTE C_PP  &mt LS(LG(LA(LC(F11)))) C_NEXT           &kp F24   &kp RS(F24)  &kp LG(LC(LA(H)))
